@@ -1,24 +1,10 @@
 {
   "version": 1,
-  "generated_at": "2026-11-28T06:45:05+00:00",
+  "generated_at": "2026-11-29T06:05:41+00:00",
   "sources": {
     "atcoder": {
-      "fetched_at": "2026-11-28T06:45:06.391390+00:00",
+      "fetched_at": "2026-11-29T06:05:41.618576+00:00",
       "contests": [
-        {
-          "source": "atcoder",
-          "source_label": "AtCoder",
-          "uid": "atcoder-abc486@cp-competitions",
-          "name": "AtCoder Beginner Contest 486",
-          "start": "2026-11-28T12:00:00+00:00",
-          "duration": 6000,
-          "url": "https://atcoder.jp/contests/abc486",
-          "detail": "赛制：Algorithm\nRated 范围：- 1999",
-          "categories": [
-            "AtCoder",
-            "Algorithm"
-          ]
-        },
         {
           "source": "atcoder",
           "source_label": "AtCoder",
@@ -134,7 +120,7 @@
       ]
     },
     "codeforces": {
-      "fetched_at": "2026-11-28T06:45:08.090150+00:00",
+      "fetched_at": "2026-11-29T06:05:41.977115+00:00",
       "contests": [
         {
           "source": "codeforces",
@@ -196,10 +182,6 @@
     }
   },
   "stamps": {
-    "atcoder-abc486@cp-competitions": {
-      "signature": "2026-11-28T12:00:00+00:00|6000|AtCoder Beginner Contest 486|https://atcoder.jp/contests/abc486",
-      "stamp": "2026-11-03T05:42:43+00:00"
-    },
     "atcoder-ahc075@cp-competitions": {
       "signature": "2026-11-29T10:00:00+00:00|14400|AtCoder Heuristic Contest 075|https://atcoder.jp/contests/ahc075",
       "stamp": "2026-11-13T05:31:52+00:00"
@@ -239,6 +221,10 @@
     "atcoder-agc083@cp-competitions": {
       "signature": "2027-01-24T12:00:00+00:00|10800|AtCoder Grand Contest 083|https://atcoder.jp/contests/agc083",
       "stamp": "2026-11-13T05:31:52+00:00"
+    },
+    "atcoder-abc486@cp-competitions": {
+      "signature": "2026-11-28T12:00:00+00:00|6000|AtCoder Beginner Contest 486|https://atcoder.jp/contests/abc486",
+      "stamp": "2026-11-03T05:42:43+00:00"
     },
     "codeforces-2292@cp-competitions": {
       "signature": "2026-11-27T14:35:00+00:00|8100|Codeforces Round 1138 (Div. 3)|https://codeforces.com/contest/2292",
