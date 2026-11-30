@@ -9,28 +9,6 @@ X-WR-TIMEZONE:UTC
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:atcoder-ahc075@cp-competitions
-DTSTAMP:20261113T053152Z
-DTSTART:20261129T100000Z
-DTEND:20261129T140000Z
-SUMMARY:[AtCoder] AtCoder Heuristic Contest 075
-DESCRIPTION:AtCoder Heuristic Contest 075\n\n开始：2026-11-29 10:00 UTC
- （北京时间 2026-11-29 18:00）\n时长：4 小时\n链接：https://a
- tcoder.jp/contests/ahc075\n\n赛制：Heuristic\nRated 范围：All\n\n由
-  cp-competitions 自动生成
-URL:https://atcoder.jp/contests/ahc075
-LOCATION:Online
-CATEGORIES:AtCoder,Heuristic
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:3 小时后开赛：AtCoder Heuristic Contest 075（AtCoder）
-TRIGGER:-PT3H
-X-WR-ALARMUID:atcoder-ahc075@cp-competitions-PT3H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:atcoder-abc487@cp-competitions
 DTSTAMP:20261110T062104Z
 DTSTART:20261205T120000Z
