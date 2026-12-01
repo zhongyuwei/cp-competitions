@@ -31,6 +31,29 @@ X-WR-ALARMUID:atcoder-abc487@cp-competitions-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:codeforces-2294@cp-competitions
+DTSTAMP:20261201T144945Z
+DTSTART:20261205T143500Z
+DTEND:20261205T163500Z
+SUMMARY:[Codeforces] Codeforces Round 1139 (Div. 2)
+DESCRIPTION:Codeforces Round 1139 (Div. 2)\n\n开始：2026-12-05 14:35 UTC
+ （北京时间 2026-12-05 22:35）\n时长：2 小时\n链接：https://c
+ odeforces.com/contest/2294\n\n赛制：Codeforces Round\n\n由 cp-competit
+ ions 自动生成
+URL:https://codeforces.com/contest/2294
+LOCATION:Online
+CATEGORIES:Codeforces,Codeforces Round
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:15 分钟后开赛：Codeforces Round 1139 (Div. 2)（Codeforce
+ s）
+TRIGGER:-PT15M
+X-WR-ALARMUID:codeforces-2294@cp-competitions-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:codeforces-2282@cp-competitions
 DTSTAMP:20261101T045250Z
 DTSTART:20261208T143500Z

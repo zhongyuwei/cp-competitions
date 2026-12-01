@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generated_at": "2026-11-30T06:46:24+00:00",
+  "generated_at": "2026-12-01T14:49:45+00:00",
   "sources": {
     "atcoder": {
-      "fetched_at": "2026-11-30T06:46:24.955535+00:00",
+      "fetched_at": "2026-12-01T14:49:46.171189+00:00",
       "contests": [
         {
           "source": "atcoder",
@@ -106,7 +106,7 @@
       ]
     },
     "codeforces": {
-      "fetched_at": "2026-11-30T06:46:25.162835+00:00",
+      "fetched_at": "2026-12-01T14:49:46.435630+00:00",
       "contests": [
         {
           "source": "codeforces",
@@ -153,6 +153,20 @@
         {
           "source": "codeforces",
           "source_label": "Codeforces",
+          "uid": "codeforces-2294@cp-competitions",
+          "name": "Codeforces Round 1139 (Div. 2)",
+          "start": "2026-12-05T14:35:00+00:00",
+          "duration": 7200,
+          "url": "https://codeforces.com/contest/2294",
+          "detail": "赛制：Codeforces Round",
+          "categories": [
+            "Codeforces",
+            "Codeforces Round"
+          ]
+        },
+        {
+          "source": "codeforces",
+          "source_label": "Codeforces",
           "uid": "codeforces-2286@cp-competitions",
           "name": "Kotlin Heroes: Practice 15",
           "start": "2026-12-01T14:30:00+00:00",
@@ -171,6 +185,10 @@
     "atcoder-abc487@cp-competitions": {
       "signature": "2026-12-05T12:00:00+00:00|6000|AtCoder Beginner Contest 487|https://atcoder.jp/contests/abc487",
       "stamp": "2026-11-10T06:21:04+00:00"
+    },
+    "codeforces-2294@cp-competitions": {
+      "signature": "2026-12-05T14:35:00+00:00|7200|Codeforces Round 1139 (Div. 2)|https://codeforces.com/contest/2294",
+      "stamp": "2026-12-01T14:49:45+00:00"
     },
     "codeforces-2282@cp-competitions": {
       "signature": "2026-12-08T14:35:00+00:00|9000|Kotlin Heroes: Episode 15|https://codeforces.com/contest/2282",
