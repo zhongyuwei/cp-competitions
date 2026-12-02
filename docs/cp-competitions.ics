@@ -257,6 +257,44 @@ X-WR-ALARMUID:atcoder-abc489@cp-competitions-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:atcoder-abc490@cp-competitions
+DTSTAMP:20261202T203226Z
+DTSTART:20261226T120000Z
+DTEND:20261226T134000Z
+SUMMARY:[AtCoder] AtCoder Goods Programming Contest (AtCoder Beginner Conte
+ st 490)
+DESCRIPTION:AtCoder Goods Programming Contest (AtCoder Beginner Contest 490
+ )\n\n开始：2026-12-26 12:00 UTC（北京时间 2026-12-26 20:00）\n时
+ 长：1 小时 40 分\n链接：https://atcoder.jp/contests/abc490\n\n赛
+ 制：Algorithm\nRated 范围：- 1999\n\n由 cp-competitions 自动生成
+URL:https://atcoder.jp/contests/abc490
+LOCATION:Online
+CATEGORIES:AtCoder,Algorithm
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:明天有比赛：AtCoder Goods Programming Contest (AtCoder Be
+ ginner Contest 490)（AtCoder）
+TRIGGER:-P1D
+X-WR-ALARMUID:atcoder-abc490@cp-competitions-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 小时后开赛：AtCoder Goods Programming Contest (AtCoder 
+ Beginner Contest 490)（AtCoder）
+TRIGGER:-PT3H
+X-WR-ALARMUID:atcoder-abc490@cp-competitions-PT3H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:15 分钟后开赛：AtCoder Goods Programming Contest (AtCoder
+  Beginner Contest 490)（AtCoder）
+TRIGGER:-PT15M
+X-WR-ALARMUID:atcoder-abc490@cp-competitions-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:atcoder-agc081@cp-competitions
 DTSTAMP:20261112T061038Z
 DTSTART:20261227T120000Z
@@ -288,6 +326,40 @@ ACTION:DISPLAY
 DESCRIPTION:15 分钟后开赛：AtCoder Grand Contest 081（AtCoder）
 TRIGGER:-PT15M
 X-WR-ALARMUID:atcoder-agc081@cp-competitions-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:atcoder-abc491@cp-competitions
+DTSTAMP:20261202T203226Z
+DTSTART:20270102T120000Z
+DTEND:20270102T134000Z
+SUMMARY:[AtCoder] AtCoder Beginner Contest 491
+DESCRIPTION:AtCoder Beginner Contest 491\n\n开始：2027-01-02 12:00 UTC
+ （北京时间 2027-01-02 20:00）\n时长：1 小时 40 分\n链接：ht
+ tps://atcoder.jp/contests/abc491\n\n赛制：Algorithm\nRated 范围：- 1
+ 999\n\n由 cp-competitions 自动生成
+URL:https://atcoder.jp/contests/abc491
+LOCATION:Online
+CATEGORIES:AtCoder,Algorithm
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:明天有比赛：AtCoder Beginner Contest 491（AtCoder）
+TRIGGER:-P1D
+X-WR-ALARMUID:atcoder-abc491@cp-competitions-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 小时后开赛：AtCoder Beginner Contest 491（AtCoder）
+TRIGGER:-PT3H
+X-WR-ALARMUID:atcoder-abc491@cp-competitions-PT3H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:15 分钟后开赛：AtCoder Beginner Contest 491（AtCoder）
+TRIGGER:-PT15M
+X-WR-ALARMUID:atcoder-abc491@cp-competitions-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
