@@ -1,24 +1,10 @@
 {
   "version": 1,
-  "generated_at": "2026-12-05T06:31:41+00:00",
+  "generated_at": "2026-12-06T06:17:37+00:00",
   "sources": {
     "atcoder": {
-      "fetched_at": "2026-12-05T06:31:42.645871+00:00",
+      "fetched_at": "2026-12-06T06:17:37.460157+00:00",
       "contests": [
-        {
-          "source": "atcoder",
-          "source_label": "AtCoder",
-          "uid": "atcoder-abc487@cp-competitions",
-          "name": "AtCoder Beginner Contest 487",
-          "start": "2026-12-05T12:00:00+00:00",
-          "duration": 6000,
-          "url": "https://atcoder.jp/contests/abc487",
-          "detail": "赛制：Algorithm\nRated 范围：- 1999",
-          "categories": [
-            "AtCoder",
-            "Algorithm"
-          ]
-        },
         {
           "source": "atcoder",
           "source_label": "AtCoder",
@@ -134,7 +120,7 @@
       ]
     },
     "codeforces": {
-      "fetched_at": "2026-12-05T06:31:42.949691+00:00",
+      "fetched_at": "2026-12-06T06:17:37.695310+00:00",
       "contests": [
         {
           "source": "codeforces",
@@ -144,6 +130,20 @@
           "start": "2026-12-14T14:35:00+00:00",
           "duration": 7200,
           "url": "https://codeforces.com/contest/2293",
+          "detail": "赛制：ICPC",
+          "categories": [
+            "Codeforces",
+            "ICPC"
+          ]
+        },
+        {
+          "source": "codeforces",
+          "source_label": "Codeforces",
+          "uid": "codeforces-2295@cp-competitions",
+          "name": "Codeforces Round (Div. 3)",
+          "start": "2026-12-11T14:35:00+00:00",
+          "duration": 8100,
+          "url": "https://codeforces.com/contest/2295",
           "detail": "赛制：ICPC",
           "categories": [
             "Codeforces",
@@ -181,20 +181,6 @@
         {
           "source": "codeforces",
           "source_label": "Codeforces",
-          "uid": "codeforces-2294@cp-competitions",
-          "name": "Codeforces Round 1139 (Div. 2)",
-          "start": "2026-12-05T14:35:00+00:00",
-          "duration": 7200,
-          "url": "https://codeforces.com/contest/2294",
-          "detail": "赛制：Codeforces Round",
-          "categories": [
-            "Codeforces",
-            "Codeforces Round"
-          ]
-        },
-        {
-          "source": "codeforces",
-          "source_label": "Codeforces",
           "uid": "codeforces-2286@cp-competitions",
           "name": "Kotlin Heroes: Practice 15",
           "start": "2026-12-01T14:30:00+00:00",
@@ -210,17 +196,13 @@
     }
   },
   "stamps": {
-    "atcoder-abc487@cp-competitions": {
-      "signature": "2026-12-05T12:00:00+00:00|6000|AtCoder Beginner Contest 487|https://atcoder.jp/contests/abc487",
-      "stamp": "2026-11-10T06:21:04+00:00"
-    },
-    "codeforces-2294@cp-competitions": {
-      "signature": "2026-12-05T14:35:00+00:00|7200|Codeforces Round 1139 (Div. 2)|https://codeforces.com/contest/2294",
-      "stamp": "2026-12-01T14:49:45+00:00"
-    },
     "codeforces-2282@cp-competitions": {
       "signature": "2026-12-08T14:35:00+00:00|9000|Kotlin Heroes: Episode 15|https://codeforces.com/contest/2282",
       "stamp": "2026-11-01T04:52:50+00:00"
+    },
+    "codeforces-2295@cp-competitions": {
+      "signature": "2026-12-11T14:35:00+00:00|8100|Codeforces Round (Div. 3)|https://codeforces.com/contest/2295",
+      "stamp": "2026-12-06T06:17:37+00:00"
     },
     "atcoder-abc488@cp-competitions": {
       "signature": "2026-12-12T12:00:00+00:00|6000|AtCoder Beginner Contest 488|https://atcoder.jp/contests/abc488",
@@ -257,6 +239,14 @@
     "atcoder-agc083@cp-competitions": {
       "signature": "2027-01-24T12:00:00+00:00|10800|AtCoder Grand Contest 083|https://atcoder.jp/contests/agc083",
       "stamp": "2026-11-13T05:31:52+00:00"
+    },
+    "atcoder-abc487@cp-competitions": {
+      "signature": "2026-12-05T12:00:00+00:00|6000|AtCoder Beginner Contest 487|https://atcoder.jp/contests/abc487",
+      "stamp": "2026-11-10T06:21:04+00:00"
+    },
+    "codeforces-2294@cp-competitions": {
+      "signature": "2026-12-05T14:35:00+00:00|7200|Codeforces Round 1139 (Div. 2)|https://codeforces.com/contest/2294",
+      "stamp": "2026-12-01T14:49:45+00:00"
     },
     "atcoder-ahc075@cp-competitions": {
       "signature": "2026-11-29T10:00:00+00:00|14400|AtCoder Heuristic Contest 075|https://atcoder.jp/contests/ahc075",
