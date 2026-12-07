@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generated_at": "2026-12-06T06:17:37+00:00",
+  "generated_at": "2026-12-07T06:46:16+00:00",
   "sources": {
     "atcoder": {
-      "fetched_at": "2026-12-06T06:17:37.460157+00:00",
+      "fetched_at": "2026-12-07T06:46:17.263994+00:00",
       "contests": [
         {
           "source": "atcoder",
@@ -120,7 +120,7 @@
       ]
     },
     "codeforces": {
-      "fetched_at": "2026-12-06T06:17:37.695310+00:00",
+      "fetched_at": "2026-12-07T06:46:17.506439+00:00",
       "contests": [
         {
           "source": "codeforces",
@@ -130,6 +130,20 @@
           "start": "2026-12-14T14:35:00+00:00",
           "duration": 7200,
           "url": "https://codeforces.com/contest/2293",
+          "detail": "赛制：ICPC",
+          "categories": [
+            "Codeforces",
+            "ICPC"
+          ]
+        },
+        {
+          "source": "codeforces",
+          "source_label": "Codeforces",
+          "uid": "codeforces-2296@cp-competitions",
+          "name": "2026-2027 ICPC, NERC, Northern Eurasia Finals (Unrated, Online Mirror, ICPC Rules, Teams Preferred)",
+          "start": "2026-12-13T08:05:00+00:00",
+          "duration": 18000,
+          "url": "https://codeforces.com/contest/2296",
           "detail": "赛制：ICPC",
           "categories": [
             "Codeforces",
@@ -207,6 +221,10 @@
     "atcoder-abc488@cp-competitions": {
       "signature": "2026-12-12T12:00:00+00:00|6000|AtCoder Beginner Contest 488|https://atcoder.jp/contests/abc488",
       "stamp": "2026-11-19T06:23:01+00:00"
+    },
+    "codeforces-2296@cp-competitions": {
+      "signature": "2026-12-13T08:05:00+00:00|18000|2026-2027 ICPC, NERC, Northern Eurasia Finals (Unrated, Online Mirror, ICPC Rules, Teams Preferred)|https://codeforces.com/contest/2296",
+      "stamp": "2026-12-07T06:46:16+00:00"
     },
     "atcoder-agc080@cp-competitions": {
       "signature": "2026-12-13T12:00:00+00:00|10800|AtCoder Grand Contest 080|https://atcoder.jp/contests/agc080",
