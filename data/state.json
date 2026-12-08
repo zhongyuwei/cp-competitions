@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generated_at": "2026-12-07T06:46:16+00:00",
+  "generated_at": "2026-12-08T10:08:07+00:00",
   "sources": {
     "atcoder": {
-      "fetched_at": "2026-12-07T06:46:17.263994+00:00",
+      "fetched_at": "2026-12-08T10:08:08.150106+00:00",
       "contests": [
         {
           "source": "atcoder",
@@ -120,8 +120,22 @@
       ]
     },
     "codeforces": {
-      "fetched_at": "2026-12-07T06:46:17.506439+00:00",
+      "fetched_at": "2026-12-08T10:08:08.401660+00:00",
       "contests": [
+        {
+          "source": "codeforces",
+          "source_label": "Codeforces",
+          "uid": "codeforces-2297@cp-competitions",
+          "name": "Codeforces Round (Div. 2)",
+          "start": "2026-12-15T14:35:00+00:00",
+          "duration": 7200,
+          "url": "https://codeforces.com/contest/2297",
+          "detail": "赛制：Codeforces Round",
+          "categories": [
+            "Codeforces",
+            "Codeforces Round"
+          ]
+        },
         {
           "source": "codeforces",
           "source_label": "Codeforces",
@@ -154,7 +168,7 @@
           "source": "codeforces",
           "source_label": "Codeforces",
           "uid": "codeforces-2295@cp-competitions",
-          "name": "Codeforces Round (Div. 3)",
+          "name": "Codeforces Round 1140 (Div. 3)",
           "start": "2026-12-11T14:35:00+00:00",
           "duration": 8100,
           "url": "https://codeforces.com/contest/2295",
@@ -215,8 +229,8 @@
       "stamp": "2026-11-01T04:52:50+00:00"
     },
     "codeforces-2295@cp-competitions": {
-      "signature": "2026-12-11T14:35:00+00:00|8100|Codeforces Round (Div. 3)|https://codeforces.com/contest/2295",
-      "stamp": "2026-12-06T06:17:37+00:00"
+      "signature": "2026-12-11T14:35:00+00:00|8100|Codeforces Round 1140 (Div. 3)|https://codeforces.com/contest/2295",
+      "stamp": "2026-12-08T10:08:07+00:00"
     },
     "atcoder-abc488@cp-competitions": {
       "signature": "2026-12-12T12:00:00+00:00|6000|AtCoder Beginner Contest 488|https://atcoder.jp/contests/abc488",
@@ -233,6 +247,10 @@
     "codeforces-2293@cp-competitions": {
       "signature": "2026-12-14T14:35:00+00:00|7200|Educational Codeforces Round 197 (Rated for Div. 2)|https://codeforces.com/contest/2293",
       "stamp": "2026-11-24T08:51:45+00:00"
+    },
+    "codeforces-2297@cp-competitions": {
+      "signature": "2026-12-15T14:35:00+00:00|7200|Codeforces Round (Div. 2)|https://codeforces.com/contest/2297",
+      "stamp": "2026-12-08T10:08:07+00:00"
     },
     "atcoder-abc489@cp-competitions": {
       "signature": "2026-12-20T12:00:00+00:00|6000|UNIQUE VISION Programming Contest 2026 (ChristmasAtCoder Beginner Contest 489)|https://atcoder.jp/contests/abc489",

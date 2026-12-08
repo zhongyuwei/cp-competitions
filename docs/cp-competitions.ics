@@ -43,14 +43,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:codeforces-2295@cp-competitions
-DTSTAMP:20261206T061737Z
+DTSTAMP:20261208T100807Z
 DTSTART:20261211T143500Z
 DTEND:20261211T165000Z
-SUMMARY:[Codeforces] Codeforces Round (Div. 3)
-DESCRIPTION:Codeforces Round (Div. 3)\n\n开始：2026-12-11 14:35 UTC（
- 北京时间 2026-12-11 22:35）\n时长：2 小时 15 分\n链接：https
- ://codeforces.com/contest/2295\n\n赛制：ICPC\n\n由 cp-competitions 自
- 动生成
+SUMMARY:[Codeforces] Codeforces Round 1140 (Div. 3)
+DESCRIPTION:Codeforces Round 1140 (Div. 3)\n\n开始：2026-12-11 14:35 UTC
+ （北京时间 2026-12-11 22:35）\n时长：2 小时 15 分\n链接：ht
+ tps://codeforces.com/contest/2295\n\n赛制：ICPC\n\n由 cp-competitions 
+ 自动生成
 URL:https://codeforces.com/contest/2295
 LOCATION:Online
 CATEGORIES:Codeforces,ICPC
@@ -58,19 +58,22 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:明天有比赛：Codeforces Round (Div. 3)（Codeforces）
+DESCRIPTION:明天有比赛：Codeforces Round 1140 (Div. 3)（Codeforces
+ ）
 TRIGGER:-P1D
 X-WR-ALARMUID:codeforces-2295@cp-competitions-P1D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:3 小时后开赛：Codeforces Round (Div. 3)（Codeforces）
+DESCRIPTION:3 小时后开赛：Codeforces Round 1140 (Div. 3)（Codeforces
+ ）
 TRIGGER:-PT3H
 X-WR-ALARMUID:codeforces-2295@cp-competitions-PT3H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:15 分钟后开赛：Codeforces Round (Div. 3)（Codeforces）
+DESCRIPTION:15 分钟后开赛：Codeforces Round 1140 (Div. 3)（Codeforce
+ s）
 TRIGGER:-PT15M
 X-WR-ALARMUID:codeforces-2295@cp-competitions-PT15M
 END:VALARM
@@ -220,6 +223,40 @@ DESCRIPTION:15 分钟后开赛：Educational Codeforces Round 197 (Rated fo
  r Div. 2)（Codeforces）
 TRIGGER:-PT15M
 X-WR-ALARMUID:codeforces-2293@cp-competitions-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:codeforces-2297@cp-competitions
+DTSTAMP:20261208T100807Z
+DTSTART:20261215T143500Z
+DTEND:20261215T163500Z
+SUMMARY:[Codeforces] Codeforces Round (Div. 2)
+DESCRIPTION:Codeforces Round (Div. 2)\n\n开始：2026-12-15 14:35 UTC（
+ 北京时间 2026-12-15 22:35）\n时长：2 小时\n链接：https://code
+ forces.com/contest/2297\n\n赛制：Codeforces Round\n\n由 cp-competition
+ s 自动生成
+URL:https://codeforces.com/contest/2297
+LOCATION:Online
+CATEGORIES:Codeforces,Codeforces Round
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:明天有比赛：Codeforces Round (Div. 2)（Codeforces）
+TRIGGER:-P1D
+X-WR-ALARMUID:codeforces-2297@cp-competitions-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 小时后开赛：Codeforces Round (Div. 2)（Codeforces）
+TRIGGER:-PT3H
+X-WR-ALARMUID:codeforces-2297@cp-competitions-PT3H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:15 分钟后开赛：Codeforces Round (Div. 2)（Codeforces）
+TRIGGER:-PT15M
+X-WR-ALARMUID:codeforces-2297@cp-competitions-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
