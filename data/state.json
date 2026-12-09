@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generated_at": "2026-12-08T10:08:07+00:00",
+  "generated_at": "2026-12-09T10:08:02+00:00",
   "sources": {
     "atcoder": {
-      "fetched_at": "2026-12-08T10:08:08.150106+00:00",
+      "fetched_at": "2026-12-09T10:08:03.023805+00:00",
       "contests": [
         {
           "source": "atcoder",
@@ -45,6 +45,20 @@
           "categories": [
             "AtCoder",
             "Algorithm"
+          ]
+        },
+        {
+          "source": "atcoder",
+          "source_label": "AtCoder",
+          "uid": "atcoder-ahc076@cp-competitions",
+          "name": "AtCoder Heuristic Contest 076",
+          "start": "2026-12-26T06:00:00+00:00",
+          "duration": 14400,
+          "url": "https://atcoder.jp/contests/ahc076",
+          "detail": "赛制：Heuristic\nRated 范围：All",
+          "categories": [
+            "AtCoder",
+            "Heuristic"
           ]
         },
         {
@@ -120,7 +134,7 @@
       ]
     },
     "codeforces": {
-      "fetched_at": "2026-12-08T10:08:08.401660+00:00",
+      "fetched_at": "2026-12-09T10:08:03.443519+00:00",
       "contests": [
         {
           "source": "codeforces",
@@ -181,20 +195,6 @@
         {
           "source": "codeforces",
           "source_label": "Codeforces",
-          "uid": "codeforces-2282@cp-competitions",
-          "name": "Kotlin Heroes: Episode 15",
-          "start": "2026-12-08T14:35:00+00:00",
-          "duration": 9000,
-          "url": "https://codeforces.com/contest/2282",
-          "detail": "赛制：ICPC",
-          "categories": [
-            "Codeforces",
-            "ICPC"
-          ]
-        },
-        {
-          "source": "codeforces",
-          "source_label": "Codeforces",
           "uid": "codeforces-2291@cp-competitions",
           "name": "ICPC 2026 Online Challenge 2 powered by Huawei",
           "start": "2026-12-08T11:00:00+00:00",
@@ -205,29 +205,11 @@
             "Codeforces",
             "IOI"
           ]
-        },
-        {
-          "source": "codeforces",
-          "source_label": "Codeforces",
-          "uid": "codeforces-2286@cp-competitions",
-          "name": "Kotlin Heroes: Practice 15",
-          "start": "2026-12-01T14:30:00+00:00",
-          "duration": 604800,
-          "url": "https://codeforces.com/contest/2286",
-          "detail": "赛制：ICPC",
-          "categories": [
-            "Codeforces",
-            "ICPC"
-          ]
         }
       ]
     }
   },
   "stamps": {
-    "codeforces-2282@cp-competitions": {
-      "signature": "2026-12-08T14:35:00+00:00|9000|Kotlin Heroes: Episode 15|https://codeforces.com/contest/2282",
-      "stamp": "2026-11-01T04:52:50+00:00"
-    },
     "codeforces-2295@cp-competitions": {
       "signature": "2026-12-11T14:35:00+00:00|8100|Codeforces Round 1140 (Div. 3)|https://codeforces.com/contest/2295",
       "stamp": "2026-12-08T10:08:07+00:00"
@@ -256,6 +238,10 @@
       "signature": "2026-12-20T12:00:00+00:00|6000|UNIQUE VISION Programming Contest 2026 (ChristmasAtCoder Beginner Contest 489)|https://atcoder.jp/contests/abc489",
       "stamp": "2026-11-20T06:08:04+00:00"
     },
+    "atcoder-ahc076@cp-competitions": {
+      "signature": "2026-12-26T06:00:00+00:00|14400|AtCoder Heuristic Contest 076|https://atcoder.jp/contests/ahc076",
+      "stamp": "2026-12-09T10:08:02+00:00"
+    },
     "atcoder-abc490@cp-competitions": {
       "signature": "2026-12-26T12:00:00+00:00|6000|AtCoder Goods Programming Contest (AtCoder Beginner Contest 490)|https://atcoder.jp/contests/abc490",
       "stamp": "2026-12-02T20:32:26+00:00"
@@ -275,6 +261,10 @@
     "atcoder-agc083@cp-competitions": {
       "signature": "2027-01-24T12:00:00+00:00|10800|AtCoder Grand Contest 083|https://atcoder.jp/contests/agc083",
       "stamp": "2026-11-13T05:31:52+00:00"
+    },
+    "codeforces-2282@cp-competitions": {
+      "signature": "2026-12-08T14:35:00+00:00|9000|Kotlin Heroes: Episode 15|https://codeforces.com/contest/2282",
+      "stamp": "2026-11-01T04:52:50+00:00"
     },
     "atcoder-abc487@cp-competitions": {
       "signature": "2026-12-05T12:00:00+00:00|6000|AtCoder Beginner Contest 487|https://atcoder.jp/contests/abc487",

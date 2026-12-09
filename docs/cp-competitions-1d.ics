@@ -9,28 +9,6 @@ X-WR-TIMEZONE:UTC
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:codeforces-2282@cp-competitions
-DTSTAMP:20261101T045250Z
-DTSTART:20261208T143500Z
-DTEND:20261208T170500Z
-SUMMARY:[Codeforces] Kotlin Heroes: Episode 15
-DESCRIPTION:Kotlin Heroes: Episode 15\n\n开始：2026-12-08 14:35 UTC（
- 北京时间 2026-12-08 22:35）\n时长：2 小时 30 分\n链接：https
- ://codeforces.com/contest/2282\n\n赛制：ICPC\n\n由 cp-competitions 自
- 动生成
-URL:https://codeforces.com/contest/2282
-LOCATION:Online
-CATEGORIES:Codeforces,ICPC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:明天有比赛：Kotlin Heroes: Episode 15（Codeforces）
-TRIGGER:-P1D
-X-WR-ALARMUID:codeforces-2282@cp-competitions-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:codeforces-2295@cp-competitions
 DTSTAMP:20261208T100807Z
 DTSTART:20261211T143500Z
@@ -191,6 +169,28 @@ DESCRIPTION:明天有比赛：UNIQUE VISION Programming Contest 2026 (Chris
  tmasAtCoder Beginner Contest 489)（AtCoder）
 TRIGGER:-P1D
 X-WR-ALARMUID:atcoder-abc489@cp-competitions-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:atcoder-ahc076@cp-competitions
+DTSTAMP:20261209T100802Z
+DTSTART:20261226T060000Z
+DTEND:20261226T100000Z
+SUMMARY:[AtCoder] AtCoder Heuristic Contest 076
+DESCRIPTION:AtCoder Heuristic Contest 076\n\n开始：2026-12-26 06:00 UTC
+ （北京时间 2026-12-26 14:00）\n时长：4 小时\n链接：https://a
+ tcoder.jp/contests/ahc076\n\n赛制：Heuristic\nRated 范围：All\n\n由
+  cp-competitions 自动生成
+URL:https://atcoder.jp/contests/ahc076
+LOCATION:Online
+CATEGORIES:AtCoder,Heuristic
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:明天有比赛：AtCoder Heuristic Contest 076（AtCoder）
+TRIGGER:-P1D
+X-WR-ALARMUID:atcoder-ahc076@cp-competitions-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
