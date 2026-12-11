@@ -32,6 +32,31 @@ X-WR-ALARMUID:codeforces-2295@cp-competitions-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:atcoder-future-contest-2027-final-open@cp-competitions
+DTSTAMP:20261211T140007Z
+DTSTART:20261212T013000Z
+DTEND:20261212T073000Z
+SUMMARY:[AtCoder] HACK TO THE FUTURE 2027 10回目記念特別本選 オー
+ プンコンテスト
+DESCRIPTION:HACK TO THE FUTURE 2027 10回目記念特別本選 オープン
+ コンテスト\n\n开始：2026-12-12 01:30 UTC（北京时间 2026-12-12
+  09:30）\n时长：6 小时\n链接：https://atcoder.jp/contests/future-
+ contest-2027-final-open\n\n赛制：Heuristic\n\n由 cp-competitions 自
+ 动生成
+URL:https://atcoder.jp/contests/future-contest-2027-final-open
+LOCATION:Online
+CATEGORIES:AtCoder,Heuristic
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:15 分钟后开赛：HACK TO THE FUTURE 2027 10回目記念特
+ 別本選 オープンコンテスト（AtCoder）
+TRIGGER:-PT15M
+X-WR-ALARMUID:atcoder-future-contest-2027-final-open@cp-competitions-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:atcoder-abc488@cp-competitions
 DTSTAMP:20261119T062301Z
 DTSTART:20261212T120000Z
@@ -259,6 +284,31 @@ ACTION:DISPLAY
 DESCRIPTION:15 分钟后开赛：AtCoder Beginner Contest 491（AtCoder）
 TRIGGER:-PT15M
 X-WR-ALARMUID:atcoder-abc491@cp-competitions-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:atcoder-arc235@cp-competitions
+DTSTAMP:20261211T140007Z
+DTSTART:20270110T120000Z
+DTEND:20270110T140000Z
+SUMMARY:[AtCoder] ALGO ARTIS Programming Contest 2027 January（AtCoder Reg
+ ular Contest-- 235）
+DESCRIPTION:ALGO ARTIS Programming Contest 2027 January（AtCoder Regular C
+ ontest-- 235）\n\n开始：2027-01-10 12:00 UTC（北京时间 2027-01-10
+  20:00）\n时长：2 小时\n链接：https://atcoder.jp/contests/arc235\
+ n\n赛制：Algorithm\nRated 范围：800 - 2399\n\n由 cp-competitions 
+ 自动生成
+URL:https://atcoder.jp/contests/arc235
+LOCATION:Online
+CATEGORIES:AtCoder,Algorithm
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:15 分钟后开赛：ALGO ARTIS Programming Contest 2027 Januar
+ y（AtCoder Regular Contest-- 235）（AtCoder）
+TRIGGER:-PT15M
+X-WR-ALARMUID:atcoder-arc235@cp-competitions-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
