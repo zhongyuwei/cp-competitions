@@ -1,38 +1,10 @@
 {
   "version": 1,
-  "generated_at": "2026-12-11T14:00:07+00:00",
+  "generated_at": "2026-12-12T13:57:45+00:00",
   "sources": {
     "atcoder": {
-      "fetched_at": "2026-12-11T14:00:07.810866+00:00",
+      "fetched_at": "2026-12-12T13:57:45.700421+00:00",
       "contests": [
-        {
-          "source": "atcoder",
-          "source_label": "AtCoder",
-          "uid": "atcoder-future-contest-2027-final-open@cp-competitions",
-          "name": "HACK TO THE FUTURE 2027 10回目記念特別本選 オープンコンテスト",
-          "start": "2026-12-12T01:30:00+00:00",
-          "duration": 21600,
-          "url": "https://atcoder.jp/contests/future-contest-2027-final-open",
-          "detail": "赛制：Heuristic",
-          "categories": [
-            "AtCoder",
-            "Heuristic"
-          ]
-        },
-        {
-          "source": "atcoder",
-          "source_label": "AtCoder",
-          "uid": "atcoder-abc488@cp-competitions",
-          "name": "AtCoder Beginner Contest 488",
-          "start": "2026-12-12T12:00:00+00:00",
-          "duration": 6000,
-          "url": "https://atcoder.jp/contests/abc488",
-          "detail": "赛制：Algorithm\nRated 范围：- 1999",
-          "categories": [
-            "AtCoder",
-            "Algorithm"
-          ]
-        },
         {
           "source": "atcoder",
           "source_label": "AtCoder",
@@ -162,7 +134,7 @@
       ]
     },
     "codeforces": {
-      "fetched_at": "2026-12-11T14:00:08.200090+00:00",
+      "fetched_at": "2026-12-12T13:57:45.951693+00:00",
       "contests": [
         {
           "source": "codeforces",
@@ -209,20 +181,6 @@
         {
           "source": "codeforces",
           "source_label": "Codeforces",
-          "uid": "codeforces-2295@cp-competitions",
-          "name": "Codeforces Round 1140 (Div. 3)",
-          "start": "2026-12-11T14:35:00+00:00",
-          "duration": 8100,
-          "url": "https://codeforces.com/contest/2295",
-          "detail": "赛制：ICPC",
-          "categories": [
-            "Codeforces",
-            "ICPC"
-          ]
-        },
-        {
-          "source": "codeforces",
-          "source_label": "Codeforces",
           "uid": "codeforces-2291@cp-competitions",
           "name": "ICPC 2026 Online Challenge 2 powered by Huawei",
           "start": "2026-12-08T11:00:00+00:00",
@@ -238,18 +196,6 @@
     }
   },
   "stamps": {
-    "codeforces-2295@cp-competitions": {
-      "signature": "2026-12-11T14:35:00+00:00|8100|Codeforces Round 1140 (Div. 3)|https://codeforces.com/contest/2295",
-      "stamp": "2026-12-08T10:08:07+00:00"
-    },
-    "atcoder-future-contest-2027-final-open@cp-competitions": {
-      "signature": "2026-12-12T01:30:00+00:00|21600|HACK TO THE FUTURE 2027 10回目記念特別本選 オープンコンテスト|https://atcoder.jp/contests/future-contest-2027-final-open",
-      "stamp": "2026-12-11T14:00:07+00:00"
-    },
-    "atcoder-abc488@cp-competitions": {
-      "signature": "2026-12-12T12:00:00+00:00|6000|AtCoder Beginner Contest 488|https://atcoder.jp/contests/abc488",
-      "stamp": "2026-11-19T06:23:01+00:00"
-    },
     "codeforces-2296@cp-competitions": {
       "signature": "2026-12-13T08:05:00+00:00|18000|2026-2027 ICPC, NERC, Northern Eurasia Finals (Unrated, Online Mirror, ICPC Rules, Teams Preferred)|https://codeforces.com/contest/2296",
       "stamp": "2026-12-07T06:46:16+00:00"
@@ -297,6 +243,18 @@
     "atcoder-agc083@cp-competitions": {
       "signature": "2027-01-24T12:00:00+00:00|10800|AtCoder Grand Contest 083|https://atcoder.jp/contests/agc083",
       "stamp": "2026-11-13T05:31:52+00:00"
+    },
+    "codeforces-2295@cp-competitions": {
+      "signature": "2026-12-11T14:35:00+00:00|8100|Codeforces Round 1140 (Div. 3)|https://codeforces.com/contest/2295",
+      "stamp": "2026-12-08T10:08:07+00:00"
+    },
+    "atcoder-future-contest-2027-final-open@cp-competitions": {
+      "signature": "2026-12-12T01:30:00+00:00|21600|HACK TO THE FUTURE 2027 10回目記念特別本選 オープンコンテスト|https://atcoder.jp/contests/future-contest-2027-final-open",
+      "stamp": "2026-12-11T14:00:07+00:00"
+    },
+    "atcoder-abc488@cp-competitions": {
+      "signature": "2026-12-12T12:00:00+00:00|6000|AtCoder Beginner Contest 488|https://atcoder.jp/contests/abc488",
+      "stamp": "2026-11-19T06:23:01+00:00"
     },
     "codeforces-2282@cp-competitions": {
       "signature": "2026-12-08T14:35:00+00:00|9000|Kotlin Heroes: Episode 15|https://codeforces.com/contest/2282",
