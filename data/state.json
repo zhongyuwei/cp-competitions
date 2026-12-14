@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generated_at": "2026-12-13T12:04:53+00:00",
+  "generated_at": "2026-12-14T06:02:47+00:00",
   "sources": {
     "atcoder": {
-      "fetched_at": "2026-12-13T12:04:54.387533+00:00",
+      "fetched_at": "2026-12-14T06:02:48.163269+00:00",
       "contests": [
         {
           "source": "atcoder",
@@ -116,12 +116,40 @@
             "AtCoder",
             "Algorithm"
           ]
+        },
+        {
+          "source": "atcoder",
+          "source_label": "AtCoder",
+          "uid": "atcoder-masters2027-qual@cp-competitions",
+          "name": "The 4th Masters Championship-qual-",
+          "start": "2027-02-28T04:00:00+00:00",
+          "duration": 21600,
+          "url": "https://atcoder.jp/contests/masters2027-qual",
+          "detail": "赛制：Heuristic",
+          "categories": [
+            "AtCoder",
+            "Heuristic"
+          ]
         }
       ]
     },
     "codeforces": {
-      "fetched_at": "2026-12-13T12:04:54.679381+00:00",
+      "fetched_at": "2026-12-14T06:02:48.428286+00:00",
       "contests": [
+        {
+          "source": "codeforces",
+          "source_label": "Codeforces",
+          "uid": "codeforces-2298@cp-competitions",
+          "name": "Codeforces Round 1142 (Div. 3)",
+          "start": "2026-12-22T14:35:00+00:00",
+          "duration": 8100,
+          "url": "https://codeforces.com/contest/2298",
+          "detail": "赛制：ICPC",
+          "categories": [
+            "Codeforces",
+            "ICPC"
+          ]
+        },
         {
           "source": "codeforces",
           "source_label": "Codeforces",
@@ -153,20 +181,6 @@
         {
           "source": "codeforces",
           "source_label": "Codeforces",
-          "uid": "codeforces-2296@cp-competitions",
-          "name": "2026-2027 ICPC, NERC, Northern Eurasia Finals (Unrated, Online Mirror, ICPC Rules, Teams Preferred)",
-          "start": "2026-12-13T08:05:00+00:00",
-          "duration": 18000,
-          "url": "https://codeforces.com/contest/2296",
-          "detail": "赛制：ICPC",
-          "categories": [
-            "Codeforces",
-            "ICPC"
-          ]
-        },
-        {
-          "source": "codeforces",
-          "source_label": "Codeforces",
           "uid": "codeforces-2291@cp-competitions",
           "name": "ICPC 2026 Online Challenge 2 powered by Huawei",
           "start": "2026-12-08T11:00:00+00:00",
@@ -182,10 +196,6 @@
     }
   },
   "stamps": {
-    "codeforces-2296@cp-competitions": {
-      "signature": "2026-12-13T08:05:00+00:00|18000|2026-2027 ICPC, NERC, Northern Eurasia Finals (Unrated, Online Mirror, ICPC Rules, Teams Preferred)|https://codeforces.com/contest/2296",
-      "stamp": "2026-12-07T06:46:16+00:00"
-    },
     "codeforces-2293@cp-competitions": {
       "signature": "2026-12-14T14:35:00+00:00|7200|Educational Codeforces Round 197 (Rated for Div. 2)|https://codeforces.com/contest/2293",
       "stamp": "2026-11-24T08:51:45+00:00"
@@ -197,6 +207,10 @@
     "atcoder-abc489@cp-competitions": {
       "signature": "2026-12-20T12:00:00+00:00|6000|UNIQUE VISION Programming Contest 2026 (ChristmasAtCoder Beginner Contest 489)|https://atcoder.jp/contests/abc489",
       "stamp": "2026-11-20T06:08:04+00:00"
+    },
+    "codeforces-2298@cp-competitions": {
+      "signature": "2026-12-22T14:35:00+00:00|8100|Codeforces Round 1142 (Div. 3)|https://codeforces.com/contest/2298",
+      "stamp": "2026-12-14T06:02:47+00:00"
     },
     "atcoder-ahc076@cp-competitions": {
       "signature": "2026-12-26T06:00:00+00:00|14400|AtCoder Heuristic Contest 076|https://atcoder.jp/contests/ahc076",
@@ -225,6 +239,14 @@
     "atcoder-agc083@cp-competitions": {
       "signature": "2027-01-24T12:00:00+00:00|10800|AtCoder Grand Contest 083|https://atcoder.jp/contests/agc083",
       "stamp": "2026-11-13T05:31:52+00:00"
+    },
+    "atcoder-masters2027-qual@cp-competitions": {
+      "signature": "2027-02-28T04:00:00+00:00|21600|The 4th Masters Championship-qual-|https://atcoder.jp/contests/masters2027-qual",
+      "stamp": "2026-12-14T06:02:47+00:00"
+    },
+    "codeforces-2296@cp-competitions": {
+      "signature": "2026-12-13T08:05:00+00:00|18000|2026-2027 ICPC, NERC, Northern Eurasia Finals (Unrated, Online Mirror, ICPC Rules, Teams Preferred)|https://codeforces.com/contest/2296",
+      "stamp": "2026-12-07T06:46:16+00:00"
     },
     "atcoder-agc080@cp-competitions": {
       "signature": "2026-12-13T12:00:00+00:00|10800|AtCoder Grand Contest 080|https://atcoder.jp/contests/agc080",

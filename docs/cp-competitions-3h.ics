@@ -9,32 +9,6 @@ X-WR-TIMEZONE:UTC
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:codeforces-2296@cp-competitions
-DTSTAMP:20261207T064616Z
-DTSTART:20261213T080500Z
-DTEND:20261213T130500Z
-SUMMARY:[Codeforces] 2026-2027 ICPC\, NERC\, Northern Eurasia Finals (Unrat
- ed\, Online Mirror\, ICPC Rules\, Teams Preferred)
-DESCRIPTION:2026-2027 ICPC\, NERC\, Northern Eurasia Finals (Unrated\, Onli
- ne Mirror\, ICPC Rules\, Teams Preferred)\n\n开始：2026-12-13 08:05 UTC
- （北京时间 2026-12-13 16:05）\n时长：5 小时\n链接：https://c
- odeforces.com/contest/2296\n\n赛制：ICPC\n\n由 cp-competitions 自动
- 生成
-URL:https://codeforces.com/contest/2296
-LOCATION:Online
-CATEGORIES:Codeforces,ICPC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:3 小时后开赛：2026-2027 ICPC\, NERC\, Northern Eurasia Fi
- nals (Unrated\, Online Mirror\, ICPC Rules\, Teams Preferred)（Codeforces
- ）
-TRIGGER:-PT3H
-X-WR-ALARMUID:codeforces-2296@cp-competitions-PT3H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:codeforces-2293@cp-competitions
 DTSTAMP:20261124T085145Z
 DTSTART:20261214T143500Z
@@ -103,6 +77,29 @@ DESCRIPTION:3 小时后开赛：UNIQUE VISION Programming Contest 2026 (Chr
  istmasAtCoder Beginner Contest 489)（AtCoder）
 TRIGGER:-PT3H
 X-WR-ALARMUID:atcoder-abc489@cp-competitions-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:codeforces-2298@cp-competitions
+DTSTAMP:20261214T060247Z
+DTSTART:20261222T143500Z
+DTEND:20261222T165000Z
+SUMMARY:[Codeforces] Codeforces Round 1142 (Div. 3)
+DESCRIPTION:Codeforces Round 1142 (Div. 3)\n\n开始：2026-12-22 14:35 UTC
+ （北京时间 2026-12-22 22:35）\n时长：2 小时 15 分\n链接：ht
+ tps://codeforces.com/contest/2298\n\n赛制：ICPC\n\n由 cp-competitions 
+ 自动生成
+URL:https://codeforces.com/contest/2298
+LOCATION:Online
+CATEGORIES:Codeforces,ICPC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 小时后开赛：Codeforces Round 1142 (Div. 3)（Codeforces
+ ）
+TRIGGER:-PT3H
+X-WR-ALARMUID:codeforces-2298@cp-competitions-PT3H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -262,6 +259,29 @@ ACTION:DISPLAY
 DESCRIPTION:3 小时后开赛：AtCoder Grand Contest 083（AtCoder）
 TRIGGER:-PT3H
 X-WR-ALARMUID:atcoder-agc083@cp-competitions-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:atcoder-masters2027-qual@cp-competitions
+DTSTAMP:20261214T060247Z
+DTSTART:20270228T040000Z
+DTEND:20270228T100000Z
+SUMMARY:[AtCoder] The 4th Masters Championship-qual-
+DESCRIPTION:The 4th Masters Championship-qual-\n\n开始：2027-02-28 04:00
+  UTC（北京时间 2027-02-28 12:00）\n时长：6 小时\n链接：https
+ ://atcoder.jp/contests/masters2027-qual\n\n赛制：Heuristic\n\n由 cp-co
+ mpetitions 自动生成
+URL:https://atcoder.jp/contests/masters2027-qual
+LOCATION:Online
+CATEGORIES:AtCoder,Heuristic
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 小时后开赛：The 4th Masters Championship-qual-（AtCode
+ r）
+TRIGGER:-PT3H
+X-WR-ALARMUID:atcoder-masters2027-qual@cp-competitions-PT3H
 END:VALARM
 END:VEVENT
 END:VCALENDAR
