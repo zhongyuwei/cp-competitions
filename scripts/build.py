@@ -103,26 +103,33 @@ def site_url() -> str:
     return f"https://{owner}.github.io/{name}"
 
 
-def collect(state: dict) -> tuple[list[Contest], list[str], dict]:
-    """抓取所有比赛源；单个源失败时退回上次成功的数据。"""
+def collect(state: dict, now: datetime) -> tuple[list[Contest], list[str], dict]:
+    """抓取所有比赛源；保留已开赛的近期记录，单源失败时退回缓存。"""
     contests: list[Contest] = []
     failures: list[str] = []
     source_state: dict = {}
 
     for module in SOURCES:
         key = module.SOURCE
+        cached = state.get("sources", {}).get(key, {}).get("contests", [])
         try:
             fetched = module.fetch()
             log(f"✅ {module.LABEL}: 抓到 {len(fetched)} 场比赛")
+            # 有些平台在开赛或结束时就从列表移除比赛。只补回已开赛且未过期的记录。
+            by_uid = {contest.uid: contest for contest in fetched}
+            for item in cached:
+                old = Contest.from_dict(item)
+                if old.start <= now <= old.end + KEEP_AFTER_END:
+                    by_uid.setdefault(old.uid, old)
+            retained = list(by_uid.values())
             source_state[key] = {
                 "fetched_at": datetime.now(UTC).isoformat(),
-                "contests": [contest.to_dict() for contest in fetched],
+                "contests": [contest.to_dict() for contest in retained],
             }
-            contests.extend(fetched)
+            contests.extend(retained)
         except Exception as error:  # noqa: BLE001 - 单源失败不影响整体
             failures.append(f"{module.LABEL}: {error}")
             log(f"❌ {module.LABEL} 抓取失败：{error}")
-            cached = state.get("sources", {}).get(key, {}).get("contests", [])
             if cached:
                 log(f"↩️  {module.LABEL}: 使用上次成功缓存的 {len(cached)} 场比赛")
                 source_state[key] = state["sources"][key]
@@ -287,7 +294,7 @@ def main() -> int:
     state = load_state()
 
     log(f"== cp-competitions build @ {now.isoformat()} ==")
-    contests, failures, source_state = collect(state)
+    contests, failures, source_state = collect(state, now)
 
     if not contests:
         log("❌ 所有比赛源都失败了，保留现有订阅文件不做覆盖")
