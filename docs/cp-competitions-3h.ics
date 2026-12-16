@@ -9,29 +9,6 @@ X-WR-TIMEZONE:UTC
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:codeforces-2297@cp-competitions
-DTSTAMP:20261213T120453Z
-DTSTART:20261215T143500Z
-DTEND:20261215T163500Z
-SUMMARY:[Codeforces] Codeforces Round 1141 (Div. 2)
-DESCRIPTION:Codeforces Round 1141 (Div. 2)\n\n开始：2026-12-15 14:35 UTC
- （北京时间 2026-12-15 22:35）\n时长：2 小时\n链接：https://c
- odeforces.com/contest/2297\n\n赛制：Codeforces Round\n\n由 cp-competit
- ions 自动生成
-URL:https://codeforces.com/contest/2297
-LOCATION:Online
-CATEGORIES:Codeforces,Codeforces Round
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:3 小时后开赛：Codeforces Round 1141 (Div. 2)（Codeforces
- ）
-TRIGGER:-PT3H
-X-WR-ALARMUID:codeforces-2297@cp-competitions-PT3H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:codeforces-2299@cp-competitions
 DTSTAMP:20261215T184512Z
 DTSTART:20261220T090500Z
@@ -82,14 +59,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:codeforces-2302@cp-competitions
-DTSTAMP:20261215T184512Z
+DTSTAMP:20261216T111519Z
 DTSTART:20261222T143500Z
 DTEND:20261222T173500Z
-SUMMARY:[Codeforces] Codeforces Round (Div. 1)
-DESCRIPTION:Codeforces Round (Div. 1)\n\n开始：2026-12-22 14:35 UTC（
- 北京时间 2026-12-22 22:35）\n时长：3 小时\n链接：https://code
- forces.com/contest/2302\n\n赛制：Codeforces Round\n\n由 cp-competition
- s 自动生成
+SUMMARY:[Codeforces] Codeforces Round 1142 (Div. 1)
+DESCRIPTION:Codeforces Round 1142 (Div. 1)\n\n开始：2026-12-22 14:35 UTC
+ （北京时间 2026-12-22 22:35）\n时长：3 小时\n链接：https://c
+ odeforces.com/contest/2302\n\n赛制：Codeforces Round\n\n由 cp-competit
+ ions 自动生成
 URL:https://codeforces.com/contest/2302
 LOCATION:Online
 CATEGORIES:Codeforces,Codeforces Round
@@ -97,21 +74,22 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:3 小时后开赛：Codeforces Round (Div. 1)（Codeforces）
+DESCRIPTION:3 小时后开赛：Codeforces Round 1142 (Div. 1)（Codeforces
+ ）
 TRIGGER:-PT3H
 X-WR-ALARMUID:codeforces-2302@cp-competitions-PT3H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:codeforces-2303@cp-competitions
-DTSTAMP:20261215T184512Z
+DTSTAMP:20261216T111519Z
 DTSTART:20261222T143500Z
 DTEND:20261222T173500Z
-SUMMARY:[Codeforces] Codeforces Round (Div. 2)
-DESCRIPTION:Codeforces Round (Div. 2)\n\n开始：2026-12-22 14:35 UTC（
- 北京时间 2026-12-22 22:35）\n时长：3 小时\n链接：https://code
- forces.com/contest/2303\n\n赛制：Codeforces Round\n\n由 cp-competition
- s 自动生成
+SUMMARY:[Codeforces] Codeforces Round 1142 (Div. 2)
+DESCRIPTION:Codeforces Round 1142 (Div. 2)\n\n开始：2026-12-22 14:35 UTC
+ （北京时间 2026-12-22 22:35）\n时长：3 小时\n链接：https://c
+ odeforces.com/contest/2303\n\n赛制：Codeforces Round\n\n由 cp-competit
+ ions 自动生成
 URL:https://codeforces.com/contest/2303
 LOCATION:Online
 CATEGORIES:Codeforces,Codeforces Round
@@ -119,21 +97,22 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:3 小时后开赛：Codeforces Round (Div. 2)（Codeforces）
+DESCRIPTION:3 小时后开赛：Codeforces Round 1142 (Div. 2)（Codeforces
+ ）
 TRIGGER:-PT3H
 X-WR-ALARMUID:codeforces-2303@cp-competitions-PT3H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:codeforces-2304@cp-competitions
-DTSTAMP:20261215T184512Z
+DTSTAMP:20261216T111519Z
 DTSTART:20261222T143500Z
 DTEND:20261222T173500Z
-SUMMARY:[Codeforces] Codeforces Round (Div. 3)
-DESCRIPTION:Codeforces Round (Div. 3)\n\n开始：2026-12-22 14:35 UTC（
- 北京时间 2026-12-22 22:35）\n时长：3 小时\n链接：https://code
- forces.com/contest/2304\n\n赛制：Codeforces Round\n\n由 cp-competition
- s 自动生成
+SUMMARY:[Codeforces] Codeforces Round 1142 (Div. 3)
+DESCRIPTION:Codeforces Round 1142 (Div. 3)\n\n开始：2026-12-22 14:35 UTC
+ （北京时间 2026-12-22 22:35）\n时长：3 小时\n链接：https://c
+ odeforces.com/contest/2304\n\n赛制：Codeforces Round\n\n由 cp-competit
+ ions 自动生成
 URL:https://codeforces.com/contest/2304
 LOCATION:Online
 CATEGORIES:Codeforces,Codeforces Round
@@ -141,9 +120,33 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:3 小时后开赛：Codeforces Round (Div. 3)（Codeforces）
+DESCRIPTION:3 小时后开赛：Codeforces Round 1142 (Div. 3)（Codeforces
+ ）
 TRIGGER:-PT3H
 X-WR-ALARMUID:codeforces-2304@cp-competitions-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:codeforces-2305@cp-competitions
+DTSTAMP:20261216T111519Z
+DTSTART:20261224T143500Z
+DTEND:20261224T170500Z
+SUMMARY:[Codeforces] Codeforces Round 1143 (Div. 3)
+DESCRIPTION:Codeforces Round 1143 (Div. 3)\n\n开始：2026-12-24 14:35 UTC
+ （北京时间 2026-12-24 22:35）\n时长：2 小时 30 分\n链接：ht
+ tps://codeforces.com/contest/2305\n\n赛制：ICPC\n\n由 cp-competitions 
+ 自动生成
+URL:https://codeforces.com/contest/2305
+LOCATION:Online
+CATEGORIES:Codeforces,ICPC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 小时后开赛：Codeforces Round 1143 (Div. 3)（Codeforces
+ ）
+TRIGGER:-PT3H
+X-WR-ALARMUID:codeforces-2305@cp-competitions-PT3H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -194,14 +197,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:codeforces-2300@cp-competitions
-DTSTAMP:20261215T184512Z
+DTSTAMP:20261216T111519Z
 DTSTART:20261226T143500Z
 DTEND:20261226T163500Z
-SUMMARY:[Codeforces] Codeforces Round (Div. 2)
-DESCRIPTION:Codeforces Round (Div. 2)\n\n开始：2026-12-26 14:35 UTC（
- 北京时间 2026-12-26 22:35）\n时长：2 小时\n链接：https://code
- forces.com/contest/2300\n\n赛制：Codeforces Round\n\n由 cp-competition
- s 自动生成
+SUMMARY:[Codeforces] Codeforces Round 1144 (Div. 2)
+DESCRIPTION:Codeforces Round 1144 (Div. 2)\n\n开始：2026-12-26 14:35 UTC
+ （北京时间 2026-12-26 22:35）\n时长：2 小时\n链接：https://c
+ odeforces.com/contest/2300\n\n赛制：Codeforces Round\n\n由 cp-competit
+ ions 自动生成
 URL:https://codeforces.com/contest/2300
 LOCATION:Online
 CATEGORIES:Codeforces,Codeforces Round
@@ -209,7 +212,8 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:3 小时后开赛：Codeforces Round (Div. 2)（Codeforces）
+DESCRIPTION:3 小时后开赛：Codeforces Round 1144 (Div. 2)（Codeforces
+ ）
 TRIGGER:-PT3H
 X-WR-ALARMUID:codeforces-2300@cp-competitions-PT3H
 END:VALARM
