@@ -286,6 +286,49 @@ X-WR-ALARMUID:atcoder-abc491@cp-competitions-PT3H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:codeforces-2306@cp-competitions
+DTSTAMP:20261218T042118Z
+DTSTART:20270105T143500Z
+DTEND:20270105T173500Z
+SUMMARY:[Codeforces] Hello 2027
+DESCRIPTION:Hello 2027\n\n开始：2027-01-05 14:35 UTC（北京时间 2027
+ -01-05 22:35）\n时长：3 小时\n链接：https://codeforces.com/contes
+ t/2306\n\n赛制：Codeforces Round\n\n由 cp-competitions 自动生成
+URL:https://codeforces.com/contest/2306
+LOCATION:Online
+CATEGORIES:Codeforces,Codeforces Round
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 小时后开赛：Hello 2027（Codeforces）
+TRIGGER:-PT3H
+X-WR-ALARMUID:codeforces-2306@cp-competitions-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:codeforces-2307@cp-competitions
+DTSTAMP:20261218T042118Z
+DTSTART:20270107T143500Z
+DTEND:20270107T163500Z
+SUMMARY:[Codeforces] Codeforces Round (Div. 2)
+DESCRIPTION:Codeforces Round (Div. 2)\n\n开始：2027-01-07 14:35 UTC（
+ 北京时间 2027-01-07 22:35）\n时长：2 小时\n链接：https://code
+ forces.com/contest/2307\n\n赛制：Codeforces Round\n\n由 cp-competition
+ s 自动生成
+URL:https://codeforces.com/contest/2307
+LOCATION:Online
+CATEGORIES:Codeforces,Codeforces Round
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 小时后开赛：Codeforces Round (Div. 2)（Codeforces）
+TRIGGER:-PT3H
+X-WR-ALARMUID:codeforces-2307@cp-competitions-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:atcoder-abc492@cp-competitions
 DTSTAMP:20261215T184512Z
 DTSTART:20270109T120000Z
