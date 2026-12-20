@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generated_at": "2026-12-19T04:16:12+00:00",
+  "generated_at": "2026-12-20T03:58:03+00:00",
   "sources": {
     "atcoder": {
-      "fetched_at": "2026-12-19T04:16:12.582823+00:00",
+      "fetched_at": "2026-12-20T03:58:04.247896+00:00",
       "contests": [
         {
           "source": "atcoder",
@@ -148,7 +148,7 @@
       ]
     },
     "codeforces": {
-      "fetched_at": "2026-12-19T04:16:12.850817+00:00",
+      "fetched_at": "2026-12-20T03:58:04.480588+00:00",
       "contests": [
         {
           "source": "codeforces",
