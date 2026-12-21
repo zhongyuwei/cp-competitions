@@ -9,6 +9,347 @@ X-WR-TIMEZONE:UTC
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:atcoder-abc485@cp-competitions
+DTSTAMP:20261221T055843Z
+DTSTART:20261121T120000Z
+DTEND:20261121T134000Z
+SUMMARY:[AtCoder] AtCoder Beginner Contest 485
+DESCRIPTION:AtCoder Beginner Contest 485\n\n开始：2026-11-21 12:00 UTC
+ （北京时间 2026-11-21 20:00）\n时长：1 小时 40 分\n链接：ht
+ tps://atcoder.jp/contests/abc485\n\n赛制：Algorithm\n\n由 cp-competiti
+ ons 自动生成
+URL:https://atcoder.jp/contests/abc485
+LOCATION:Online
+CATEGORIES:AtCoder,Algorithm
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:codeforces-2287@cp-competitions
+DTSTAMP:20261221T055843Z
+DTSTART:20261121T143500Z
+DTEND:20261121T163500Z
+SUMMARY:[Codeforces] Codeforces Round 1136 (Div. 1)
+DESCRIPTION:Codeforces Round 1136 (Div. 1)\n\n开始：2026-11-21 14:35 UTC
+ （北京时间 2026-11-21 22:35）\n时长：2 小时\n链接：https://c
+ odeforces.com/contest/2287\n\n赛制：Codeforces Round\n\n由 cp-competit
+ ions 自动生成
+URL:https://codeforces.com/contest/2287
+LOCATION:Online
+CATEGORIES:Codeforces,Codeforces Round
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:codeforces-2288@cp-competitions
+DTSTAMP:20261221T055843Z
+DTSTART:20261121T143500Z
+DTEND:20261121T163500Z
+SUMMARY:[Codeforces] Codeforces Round 1136 (Div. 2)
+DESCRIPTION:Codeforces Round 1136 (Div. 2)\n\n开始：2026-11-21 14:35 UTC
+ （北京时间 2026-11-21 22:35）\n时长：2 小时\n链接：https://c
+ odeforces.com/contest/2288\n\n赛制：Codeforces Round\n\n由 cp-competit
+ ions 自动生成
+URL:https://codeforces.com/contest/2288
+LOCATION:Online
+CATEGORIES:Codeforces,Codeforces Round
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:codeforces-2289@cp-competitions
+DTSTAMP:20261221T055843Z
+DTSTART:20261122T090500Z
+DTEND:20261122T110500Z
+SUMMARY:[Codeforces] Codeforces Round 1137 (Div. 2)
+DESCRIPTION:Codeforces Round 1137 (Div. 2)\n\n开始：2026-11-22 09:05 UTC
+ （北京时间 2026-11-22 17:05）\n时长：2 小时\n链接：https://c
+ odeforces.com/contest/2289\n\n赛制：Codeforces Round\n\n由 cp-competit
+ ions 自动生成
+URL:https://codeforces.com/contest/2289
+LOCATION:Online
+CATEGORIES:Codeforces,Codeforces Round
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:atcoder-arc234@cp-competitions
+DTSTAMP:20261221T055843Z
+DTSTART:20261122T120000Z
+DTEND:20261122T143000Z
+SUMMARY:[AtCoder] AtCoder Regular Contest++ 234
+DESCRIPTION:AtCoder Regular Contest++ 234\n\n开始：2026-11-22 12:00 UTC
+ （北京时间 2026-11-22 20:00）\n时长：2 小时 30 分\n链接：ht
+ tps://atcoder.jp/contests/arc234\n\n赛制：Algorithm\n\n由 cp-competiti
+ ons 自动生成
+URL:https://atcoder.jp/contests/arc234
+LOCATION:Online
+CATEGORIES:AtCoder,Algorithm
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:atcoder-ycpc2026@cp-competitions
+DTSTAMP:20261221T055843Z
+DTSTART:20261127T083000Z
+DTEND:20261127T113000Z
+SUMMARY:[AtCoder] YCPC 2026
+DESCRIPTION:YCPC 2026\n\n开始：2026-11-27 08:30 UTC（北京时间 2026-
+ 11-27 16:30）\n时长：3 小时\n链接：https://atcoder.jp/contests/yc
+ pc2026\n\n赛制：Algorithm\n\n由 cp-competitions 自动生成
+URL:https://atcoder.jp/contests/ycpc2026
+LOCATION:Online
+CATEGORIES:AtCoder,Algorithm
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:codeforces-2292@cp-competitions
+DTSTAMP:20261221T055843Z
+DTSTART:20261127T143500Z
+DTEND:20261127T165000Z
+SUMMARY:[Codeforces] Codeforces Round 1138 (Div. 3)
+DESCRIPTION:Codeforces Round 1138 (Div. 3)\n\n开始：2026-11-27 14:35 UTC
+ （北京时间 2026-11-27 22:35）\n时长：2 小时 15 分\n链接：ht
+ tps://codeforces.com/contest/2292\n\n赛制：ICPC\n\n由 cp-competitions 
+ 自动生成
+URL:https://codeforces.com/contest/2292
+LOCATION:Online
+CATEGORIES:Codeforces,ICPC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:atcoder-abc486@cp-competitions
+DTSTAMP:20261221T055843Z
+DTSTART:20261128T120000Z
+DTEND:20261128T134000Z
+SUMMARY:[AtCoder] AtCoder Beginner Contest 486
+DESCRIPTION:AtCoder Beginner Contest 486\n\n开始：2026-11-28 12:00 UTC
+ （北京时间 2026-11-28 20:00）\n时长：1 小时 40 分\n链接：ht
+ tps://atcoder.jp/contests/abc486\n\n赛制：Algorithm\n\n由 cp-competiti
+ ons 自动生成
+URL:https://atcoder.jp/contests/abc486
+LOCATION:Online
+CATEGORIES:AtCoder,Algorithm
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:atcoder-ahc075@cp-competitions
+DTSTAMP:20261221T055843Z
+DTSTART:20261129T100000Z
+DTEND:20261129T140000Z
+SUMMARY:[AtCoder] AtCoder Heuristic Contest 075
+DESCRIPTION:AtCoder Heuristic Contest 075\n\n开始：2026-11-29 10:00 UTC
+ （北京时间 2026-11-29 18:00）\n时长：4 小时\n链接：https://a
+ tcoder.jp/contests/ahc075\n\n赛制：Heuristic\n\n由 cp-competitions 自
+ 动生成
+URL:https://atcoder.jp/contests/ahc075
+LOCATION:Online
+CATEGORIES:AtCoder,Heuristic
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:atcoder-abc487@cp-competitions
+DTSTAMP:20261221T055843Z
+DTSTART:20261205T120000Z
+DTEND:20261205T134000Z
+SUMMARY:[AtCoder] AtCoder Beginner Contest 487
+DESCRIPTION:AtCoder Beginner Contest 487\n\n开始：2026-12-05 12:00 UTC
+ （北京时间 2026-12-05 20:00）\n时长：1 小时 40 分\n链接：ht
+ tps://atcoder.jp/contests/abc487\n\n赛制：Algorithm\n\n由 cp-competiti
+ ons 自动生成
+URL:https://atcoder.jp/contests/abc487
+LOCATION:Online
+CATEGORIES:AtCoder,Algorithm
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:codeforces-2294@cp-competitions
+DTSTAMP:20261221T055843Z
+DTSTART:20261205T143500Z
+DTEND:20261205T163500Z
+SUMMARY:[Codeforces] Codeforces Round 1139 (Div. 2)
+DESCRIPTION:Codeforces Round 1139 (Div. 2)\n\n开始：2026-12-05 14:35 UTC
+ （北京时间 2026-12-05 22:35）\n时长：2 小时\n链接：https://c
+ odeforces.com/contest/2294\n\n赛制：Codeforces Round\n\n由 cp-competit
+ ions 自动生成
+URL:https://codeforces.com/contest/2294
+LOCATION:Online
+CATEGORIES:Codeforces,Codeforces Round
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:codeforces-2282@cp-competitions
+DTSTAMP:20261221T055843Z
+DTSTART:20261208T143500Z
+DTEND:20261208T170500Z
+SUMMARY:[Codeforces] Kotlin Heroes: Episode 15
+DESCRIPTION:Kotlin Heroes: Episode 15\n\n开始：2026-12-08 14:35 UTC（
+ 北京时间 2026-12-08 22:35）\n时长：2 小时 30 分\n链接：https
+ ://codeforces.com/contest/2282\n\n赛制：ICPC\n\n由 cp-competitions 自
+ 动生成
+URL:https://codeforces.com/contest/2282
+LOCATION:Online
+CATEGORIES:Codeforces,ICPC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:codeforces-2295@cp-competitions
+DTSTAMP:20261221T055843Z
+DTSTART:20261211T144500Z
+DTEND:20261211T170000Z
+SUMMARY:[Codeforces] Codeforces Round 1140 (Div. 3)
+DESCRIPTION:Codeforces Round 1140 (Div. 3)\n\n开始：2026-12-11 14:45 UTC
+ （北京时间 2026-12-11 22:45）\n时长：2 小时 15 分\n链接：ht
+ tps://codeforces.com/contest/2295\n\n赛制：ICPC\n\n由 cp-competitions 
+ 自动生成
+URL:https://codeforces.com/contest/2295
+LOCATION:Online
+CATEGORIES:Codeforces,ICPC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:atcoder-future-contest-2027-final-open@cp-competitions
+DTSTAMP:20261221T055843Z
+DTSTART:20261212T013000Z
+DTEND:20261212T073000Z
+SUMMARY:[AtCoder] HACK TO THE FUTURE 2027 10回目記念特別本選 オー
+ プンコンテスト
+DESCRIPTION:HACK TO THE FUTURE 2027 10回目記念特別本選 オープン
+ コンテスト\n\n开始：2026-12-12 01:30 UTC（北京时间 2026-12-12
+  09:30）\n时长：6 小时\n链接：https://atcoder.jp/contests/future-
+ contest-2027-final-open\n\n赛制：Heuristic\n\n由 cp-competitions 自
+ 动生成
+URL:https://atcoder.jp/contests/future-contest-2027-final-open
+LOCATION:Online
+CATEGORIES:AtCoder,Heuristic
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:atcoder-abc488@cp-competitions
+DTSTAMP:20261221T055843Z
+DTSTART:20261212T120000Z
+DTEND:20261212T134000Z
+SUMMARY:[AtCoder] AtCoder Beginner Contest 488
+DESCRIPTION:AtCoder Beginner Contest 488\n\n开始：2026-12-12 12:00 UTC
+ （北京时间 2026-12-12 20:00）\n时长：1 小时 40 分\n链接：ht
+ tps://atcoder.jp/contests/abc488\n\n赛制：Algorithm\n\n由 cp-competiti
+ ons 自动生成
+URL:https://atcoder.jp/contests/abc488
+LOCATION:Online
+CATEGORIES:AtCoder,Algorithm
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:codeforces-2296@cp-competitions
+DTSTAMP:20261221T055843Z
+DTSTART:20261213T080500Z
+DTEND:20261213T130500Z
+SUMMARY:[Codeforces] 2026-2027 ICPC\, NERC\, Northern Eurasia Finals (Unrat
+ ed\, Online Mirror\, ICPC Rules\, Teams Preferred)
+DESCRIPTION:2026-2027 ICPC\, NERC\, Northern Eurasia Finals (Unrated\, Onli
+ ne Mirror\, ICPC Rules\, Teams Preferred)\n\n开始：2026-12-13 08:05 UTC
+ （北京时间 2026-12-13 16:05）\n时长：5 小时\n链接：https://c
+ odeforces.com/contest/2296\n\n赛制：ICPC\n\n由 cp-competitions 自动
+ 生成
+URL:https://codeforces.com/contest/2296
+LOCATION:Online
+CATEGORIES:Codeforces,ICPC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:atcoder-agc080@cp-competitions
+DTSTAMP:20261221T055843Z
+DTSTART:20261213T120000Z
+DTEND:20261213T150000Z
+SUMMARY:[AtCoder] AtCoder Grand Contest 080
+DESCRIPTION:AtCoder Grand Contest 080\n\n开始：2026-12-13 12:00 UTC（
+ 北京时间 2026-12-13 20:00）\n时长：3 小时\n链接：https://atco
+ der.jp/contests/agc080\n\n赛制：Algorithm\n\n由 cp-competitions 自动
+ 生成
+URL:https://atcoder.jp/contests/agc080
+LOCATION:Online
+CATEGORIES:AtCoder,Algorithm
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:codeforces-2293@cp-competitions
+DTSTAMP:20261221T055843Z
+DTSTART:20261214T143500Z
+DTEND:20261214T163500Z
+SUMMARY:[Codeforces] Educational Codeforces Round 197 (Rated for Div. 2)
+DESCRIPTION:Educational Codeforces Round 197 (Rated for Div. 2)\n\n开始
+ ：2026-12-14 14:35 UTC（北京时间 2026-12-14 22:35）\n时长：2 小
+ 时\n链接：https://codeforces.com/contest/2293\n\n赛制：ICPC\n\n由 
+ cp-competitions 自动生成
+URL:https://codeforces.com/contest/2293
+LOCATION:Online
+CATEGORIES:Codeforces,ICPC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:codeforces-2297@cp-competitions
+DTSTAMP:20261221T055843Z
+DTSTART:20261215T143500Z
+DTEND:20261215T163500Z
+SUMMARY:[Codeforces] Codeforces Round 1141 (Div. 2)
+DESCRIPTION:Codeforces Round 1141 (Div. 2)\n\n开始：2026-12-15 14:35 UTC
+ （北京时间 2026-12-15 22:35）\n时长：2 小时\n链接：https://c
+ odeforces.com/contest/2297\n\n赛制：Codeforces Round\n\n由 cp-competit
+ ions 自动生成
+URL:https://codeforces.com/contest/2297
+LOCATION:Online
+CATEGORIES:Codeforces,Codeforces Round
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:codeforces-2299@cp-competitions
+DTSTAMP:20261221T055843Z
+DTSTART:20261220T090500Z
+DTEND:20261220T140500Z
+SUMMARY:[Codeforces] 2026-2027 ICPC\, SWERC (Unrated\, Online Mirror\, ICPC
+  Rules\, Teams Preferred)
+DESCRIPTION:2026-2027 ICPC\, SWERC (Unrated\, Online Mirror\, ICPC Rules\, 
+ Teams Preferred)\n\n开始：2026-12-20 09:05 UTC（北京时间 2026-12-2
+ 0 17:05）\n时长：5 小时\n链接：https://codeforces.com/contest/229
+ 9\n\n赛制：ICPC\n\n由 cp-competitions 自动生成
+URL:https://codeforces.com/contest/2299
+LOCATION:Online
+CATEGORIES:Codeforces,ICPC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:atcoder-abc489@cp-competitions
+DTSTAMP:20261221T055843Z
+DTSTART:20261220T120000Z
+DTEND:20261220T134000Z
+SUMMARY:[AtCoder] UNIQUE VISION Programming Contest 2026 Christmas (AtCoder
+  Beginner Contest 489)
+DESCRIPTION:UNIQUE VISION Programming Contest 2026 Christmas (AtCoder Begin
+ ner Contest 489)\n\n开始：2026-12-20 12:00 UTC（北京时间 2026-12-2
+ 0 20:00）\n时长：1 小时 40 分\n链接：https://atcoder.jp/contests
+ /abc489\n\n赛制：Algorithm\n\n由 cp-competitions 自动生成
+URL:https://atcoder.jp/contests/abc489
+LOCATION:Online
+CATEGORIES:AtCoder,Algorithm
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:codeforces-2302@cp-competitions
 DTSTAMP:20261216T111519Z
 DTSTART:20261222T143500Z
@@ -108,8 +449,8 @@ DTEND:20261226T100000Z
 SUMMARY:[AtCoder] AtCoder Heuristic Contest 076
 DESCRIPTION:AtCoder Heuristic Contest 076\n\n开始：2026-12-26 06:00 UTC
  （北京时间 2026-12-26 14:00）\n时长：4 小时\n链接：https://a
- tcoder.jp/contests/ahc076\n\n赛制：Heuristic\nRated 范围：All\n\n由
-  cp-competitions 自动生成
+ tcoder.jp/contests/ahc076\n\n赛制：Heuristic\n\n由 cp-competitions 自
+ 动生成
 URL:https://atcoder.jp/contests/ahc076
 LOCATION:Online
 CATEGORIES:AtCoder,Heuristic
@@ -132,7 +473,7 @@ SUMMARY:[AtCoder] AtCoder Goods Programming Contest (AtCoder Beginner Conte
 DESCRIPTION:AtCoder Goods Programming Contest (AtCoder Beginner Contest 490
  )\n\n开始：2026-12-26 12:00 UTC（北京时间 2026-12-26 20:00）\n时
  长：1 小时 40 分\n链接：https://atcoder.jp/contests/abc490\n\n赛
- 制：Algorithm\nRated 范围：- 1999\n\n由 cp-competitions 自动生成
+ 制：Algorithm\n\n由 cp-competitions 自动生成
 URL:https://atcoder.jp/contests/abc490
 LOCATION:Online
 CATEGORIES:AtCoder,Algorithm
@@ -177,8 +518,8 @@ DTEND:20261227T150000Z
 SUMMARY:[AtCoder] AtCoder Grand Contest 081
 DESCRIPTION:AtCoder Grand Contest 081\n\n开始：2026-12-27 12:00 UTC（
  北京时间 2026-12-27 20:00）\n时长：3 小时\n链接：https://atco
- der.jp/contests/agc081\n\n赛制：Algorithm\nRated 范围：2400 -\n\n由
-  cp-competitions 自动生成
+ der.jp/contests/agc081\n\n赛制：Algorithm\n\n由 cp-competitions 自动
+ 生成
 URL:https://atcoder.jp/contests/agc081
 LOCATION:Online
 CATEGORIES:AtCoder,Algorithm
@@ -222,7 +563,7 @@ SUMMARY:[AtCoder] AtCoder Beginner Contest 491 (Promotion of Engineer Guild
 DESCRIPTION:AtCoder Beginner Contest 491 (Promotion of Engineer Guild Fes)\
  n\n开始：2027-01-02 12:00 UTC（北京时间 2027-01-02 20:00）\n时
  长：1 小时 40 分\n链接：https://atcoder.jp/contests/abc491\n\n赛
- 制：Algorithm\nRated 范围：- 1999\n\n由 cp-competitions 自动生成
+ 制：Algorithm\n\n由 cp-competitions 自动生成
 URL:https://atcoder.jp/contests/abc491
 LOCATION:Online
 CATEGORIES:AtCoder,Algorithm
@@ -289,7 +630,7 @@ SUMMARY:[AtCoder] AtCoder Beginner Contest 492 (Promotion of Engineer Guild
 DESCRIPTION:AtCoder Beginner Contest 492 (Promotion of Engineer Guild Fes)\
  n\n开始：2027-01-09 12:00 UTC（北京时间 2027-01-09 20:00）\n时
  长：1 小时 40 分\n链接：https://atcoder.jp/contests/abc492\n\n赛
- 制：Algorithm\nRated 范围：- 1999\n\n由 cp-competitions 自动生成
+ 制：Algorithm\n\n由 cp-competitions 自动生成
 URL:https://atcoder.jp/contests/abc492
 LOCATION:Online
 CATEGORIES:AtCoder,Algorithm
@@ -313,8 +654,7 @@ SUMMARY:[AtCoder] ALGO ARTIS Programming Contest 2027 January（AtCoder Reg
 DESCRIPTION:ALGO ARTIS Programming Contest 2027 January（AtCoder Regular C
  ontest-- 235）\n\n开始：2027-01-10 12:00 UTC（北京时间 2027-01-10
   20:00）\n时长：2 小时\n链接：https://atcoder.jp/contests/arc235\
- n\n赛制：Algorithm\nRated 范围：800 - 2399\n\n由 cp-competitions 
- 自动生成
+ n\n赛制：Algorithm\n\n由 cp-competitions 自动生成
 URL:https://atcoder.jp/contests/arc235
 LOCATION:Online
 CATEGORIES:AtCoder,Algorithm
@@ -336,8 +676,8 @@ DTEND:20270117T150000Z
 SUMMARY:[AtCoder] AtCoder Grand Contest 082
 DESCRIPTION:AtCoder Grand Contest 082\n\n开始：2027-01-17 12:00 UTC（
  北京时间 2027-01-17 20:00）\n时长：3 小时\n链接：https://atco
- der.jp/contests/agc082\n\n赛制：Algorithm\nRated 范围：2400 -\n\n由
-  cp-competitions 自动生成
+ der.jp/contests/agc082\n\n赛制：Algorithm\n\n由 cp-competitions 自动
+ 生成
 URL:https://atcoder.jp/contests/agc082
 LOCATION:Online
 CATEGORIES:AtCoder,Algorithm
@@ -358,8 +698,8 @@ DTEND:20270124T150000Z
 SUMMARY:[AtCoder] AtCoder Grand Contest 083
 DESCRIPTION:AtCoder Grand Contest 083\n\n开始：2027-01-24 12:00 UTC（
  北京时间 2027-01-24 20:00）\n时长：3 小时\n链接：https://atco
- der.jp/contests/agc083\n\n赛制：Algorithm\nRated 范围：2400 -\n\n由
-  cp-competitions 自动生成
+ der.jp/contests/agc083\n\n赛制：Algorithm\n\n由 cp-competitions 自动
+ 生成
 URL:https://atcoder.jp/contests/agc083
 LOCATION:Online
 CATEGORIES:AtCoder,Algorithm
