@@ -30,6 +30,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 from ics import build_calendar  # noqa: E402
 from model import Contest, human_duration  # noqa: E402
 from sources import SOURCES  # noqa: E402
+from settings import KEEP_AFTER_END, MAX_DURATION  # noqa: E402
 
 UTC = timezone.utc
 BEIJING = timezone(timedelta(hours=8))
@@ -54,13 +55,6 @@ VARIANT_FEEDS: dict[str, tuple[timedelta, str]] = {
     "3h": (timedelta(hours=3), "3 小时后开赛：{name}（{label}）"),
     "15m": (timedelta(minutes=15), "15 分钟后开赛：{name}（{label}）"),
 }
-
-# 已经结束超过这个时长的比赛不再输出（避免长赛程比赛刚开始就从日历里消失）
-KEEP_AFTER_END = timedelta(hours=6)
-
-# —— 过滤规则：单场比赛时长严格大于这个值时，不写进日历 ——
-# 12 小时以上的多为 heuristic / marathon / 长期作业类比赛，塞进日历会占掉大半天
-MAX_DURATION = timedelta(hours=12)
 
 FALLBACK_SITE_URL = "https://zhongyuwei.github.io/cp-competitions"
 
@@ -112,16 +106,17 @@ def collect(state: dict, now: datetime) -> tuple[list[Contest], list[str], dict]
     for module in SOURCES:
         key = module.SOURCE
         cached = state.get("sources", {}).get(key, {}).get("contests", [])
+        cutoff = now - KEEP_AFTER_END
         try:
-            fetched = module.fetch()
+            fetched = module.fetch(since=cutoff)
             log(f"✅ {module.LABEL}: 抓到 {len(fetched)} 场比赛")
             # 有些平台在开赛或结束时就从列表移除比赛。只补回已开赛且未过期的记录。
             by_uid = {contest.uid: contest for contest in fetched}
             for item in cached:
                 old = Contest.from_dict(item)
-                if old.start <= now <= old.end + KEEP_AFTER_END:
+                if old.start <= now and old.end >= cutoff:
                     by_uid.setdefault(old.uid, old)
-            retained = list(by_uid.values())
+            retained = [contest for contest in by_uid.values() if contest.end >= cutoff]
             source_state[key] = {
                 "fetched_at": datetime.now(UTC).isoformat(),
                 "contests": [contest.to_dict() for contest in retained],
@@ -132,14 +127,17 @@ def collect(state: dict, now: datetime) -> tuple[list[Contest], list[str], dict]
             log(f"❌ {module.LABEL} 抓取失败：{error}")
             if cached:
                 log(f"↩️  {module.LABEL}: 使用上次成功缓存的 {len(cached)} 场比赛")
-                source_state[key] = state["sources"][key]
-                contests.extend(Contest.from_dict(item) for item in cached)
+                retained = [Contest.from_dict(item) for item in cached]
+                retained = [contest for contest in retained if contest.end >= cutoff]
+                source_state[key] = {**state["sources"][key],
+                                     "contests": [contest.to_dict() for contest in retained]}
+                contests.extend(retained)
 
     return contests, failures, source_state
 
 
 def prune(contests: list[Contest], now: datetime) -> list[Contest]:
-    """只保留尚未结束（或刚结束不久）的比赛，按开始时间排序。"""
+    """保留未结束及过去 30 天内结束的比赛，按开始时间排序。"""
     kept = [contest for contest in contests if contest.end >= now - KEEP_AFTER_END]
     kept.sort(key=lambda contest: (contest.start, contest.source_label))
     return kept
@@ -168,11 +166,14 @@ def apply_stamps(contests: list[Contest], state: dict, now: datetime) -> dict:
             ]
         )
         old = previous.get(contest.uid, {})
-        if old.get("signature") == signature and old.get("stamp"):
+        has_alarms = contest.end > now
+        if (old.get("signature") == signature and old.get("stamp")
+                and old.get("has_alarms", True) == has_alarms):
             contest.stamp = datetime.fromisoformat(old["stamp"])
         else:
             contest.stamp = now
-        stamps[contest.uid] = {"signature": signature, "stamp": contest.stamp.isoformat()}
+        stamps[contest.uid] = {"signature": signature, "stamp": contest.stamp.isoformat(),
+                               "has_alarms": has_alarms}
 
     # 为还没出现的比赛保留旧记录（万一某次抓取失败又恢复，时间戳仍然稳定）
     for uid, value in previous.items():
@@ -233,7 +234,11 @@ def contest_row(contest: Contest) -> str:
 
 
 def write_index(contests: list[Contest], excluded: list[Contest], now: datetime, base_url: str) -> Path:
-    rows = [contest_row(contest) for contest in contests]
+    upcoming = [contest for contest in contests if contest.end > now]
+    past = [contest for contest in contests if contest.end <= now]
+    rows = [contest_row(contest) for contest in upcoming]
+    past_rows = [contest_row(contest) for contest in reversed(past)]
+    next_contest = next((contest for contest in upcoming if contest.start >= now), None)
 
     if excluded:
         excluded_block = (
@@ -273,11 +278,13 @@ def write_index(contests: list[Contest], excluded: list[Contest], now: datetime,
         "{{UPDATED_AT}}": now.astimezone(BEIJING).strftime("%Y-%m-%d %H:%M（北京时间）"),
         "{{TOTAL}}": str(len(contests)),
         "{{SUMMARY}}": summary,
+        "{{PAST_TOTAL}}": str(len(past)),
+        "{{PAST_ROWS}}": "\n".join(past_rows) if past_rows else '<tr><td colspan="4" class="empty">暂无已结束的比赛</td></tr>',
         "{{ROWS}}": "\n".join(rows) if rows else '<tr><td colspan="4" class="empty">暂无已排期的比赛</td></tr>',
         "{{EXCLUDED}}": excluded_block,
         "{{FIRST_START}}": (
-            contests[0].start.astimezone(BEIJING).strftime("%Y-%m-%d %H:%M")
-            if contests
+            next_contest.start.astimezone(BEIJING).strftime("%Y-%m-%d %H:%M")
+            if next_contest
             else "—"
         ),
     }

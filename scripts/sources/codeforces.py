@@ -10,6 +10,7 @@ import urllib.request
 from datetime import datetime, timedelta, timezone
 
 from model import Contest
+from settings import KEEP_AFTER_END
 
 SOURCE = "codeforces"
 LABEL = "Codeforces"
@@ -18,8 +19,8 @@ BASE_URL = "https://codeforces.com/contest"
 
 UA = "Mozilla/5.0 (compatible; cp-competitions/1.0)"
 
-# 只有还没开始（BEFORE）和正在进行的比赛（CODING）才进入日历
-ACTIVE_PHASES = {"BEFORE", "CODING"}
+# 纳入尚未开始、进行中、系统测试及已结束的比赛。
+CONTEST_PHASES = {"BEFORE", "CODING", "PENDING_SYSTEM_TEST", "SYSTEM_TEST", "FINISHED"}
 
 TYPE_LABELS = {
     "CF": "Codeforces Round",
@@ -45,15 +46,22 @@ def _get(url: str, attempts: int = 3) -> dict:
     raise RuntimeError(f"抓取 {url} 失败：{last_error}")
 
 
-def fetch() -> list[Contest]:
+def fetch(*, since: datetime | None = None) -> list[Contest]:
+    if since is None:
+        since = datetime.now(timezone.utc) - KEEP_AFTER_END
     payload = _get(API_URL)
 
     contests: list[Contest] = []
     for item in payload["result"]:
-        if item.get("phase") not in ACTIVE_PHASES:
+        if item.get("phase") not in CONTEST_PHASES:
             continue
         start_seconds = item.get("startTimeSeconds")
         if start_seconds is None:
+            continue
+
+        start = datetime.fromtimestamp(start_seconds, tz=timezone.utc)
+        duration = timedelta(seconds=item.get("durationSeconds", 0))
+        if start + duration < since:
             continue
 
         contest_type = item.get("type", "CF")
@@ -64,8 +72,8 @@ def fetch() -> list[Contest]:
                 source_label=LABEL,
                 uid=f"{SOURCE}-{item['id']}@cp-competitions",
                 name=item["name"],
-                start=datetime.fromtimestamp(start_seconds, tz=timezone.utc),
-                duration=timedelta(seconds=item.get("durationSeconds", 0)),
+                start=start,
+                duration=duration,
                 url=f"{BASE_URL}/{item['id']}",
                 detail=f"赛制：{type_label}" if type_label else "",
                 categories=[LABEL, type_label] if type_label else [LABEL],

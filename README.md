@@ -1,6 +1,6 @@
 # cp-competitions
 
-AtCoder / Codeforces 近期比赛的日历订阅源（`.ics`），由 GitHub Actions 每天自动抓取更新。
+AtCoder / Codeforces 过去 30 天内结束的比赛、正在进行和未来已排期比赛的日历订阅源（`.ics`），由 GitHub Actions 每天自动抓取更新。
 
 ## 订阅地址
 
@@ -15,7 +15,7 @@ AtCoder / Codeforces 近期比赛的日历订阅源（`.ics`），由 GitHub Act
 
 ## 提醒
 
-主订阅给每场比赛挂了 3 个 `VALARM`：
+主订阅给未结束比赛挂了 3 个 `VALARM`：
 
 - 比赛开始前 **1 天**
 - 比赛开始前 **3 小时**
@@ -32,7 +32,7 @@ AtCoder / Codeforces 近期比赛的日历订阅源（`.ics`），由 GitHub Act
 
 ## 过滤规则
 
-**单场比赛时长 > 12 小时的，不写入日历。** 阈值在 `scripts/build.py` 的 `MAX_DURATION`（默认 `timedelta(hours=12)`），改完提交即可生效。
+**单场比赛时长 > 12 小时的，不写入日历。** 阈值在 `scripts/settings.py` 的 `MAX_DURATION`（默认 `timedelta(hours=12)`），改完提交即可生效。
 
 - 被过滤的比赛不会出现在任何 `.ics` 里（主订阅和 `-1d` / `-3h` / `-15m` 变体都不写）；
 - 订阅页底部会单独列出这些被排除的比赛，方便确认过滤是否按预期工作；
@@ -42,8 +42,8 @@ AtCoder / Codeforces 近期比赛的日历订阅源（`.ics`），由 GitHub Act
 
 | 源 | 抓取方式 |
 | --- | --- |
-| AtCoder | 解析 <https://atcoder.jp/contests/> 页面的 “Upcoming Contests” 表格 |
-| Codeforces | 官方 API <https://codeforces.com/api/contest.list>（`phase` 为 `BEFORE` / `CODING`） |
+| AtCoder | 解析 <https://atcoder.jp/contests/> 页面的 “Upcoming / Active / Recent Contests” 表格，必要时查询比赛归档并自动翻页 |
+| Codeforces | 官方 API <https://codeforces.com/api/contest.list>（包括 `BEFORE` / `CODING` / `PENDING_SYSTEM_TEST` / `SYSTEM_TEST` / `FINISHED`） |
 
 两个源都用标准库 `urllib` + 正则实现，**没有第三方依赖**，Actions 里不需要 `pip install`。
 
@@ -56,6 +56,7 @@ AtCoder / Codeforces 近期比赛的日历订阅源（`.ics`），由 GitHub Act
 scripts/
   build.py            # 入口：抓取 → 生成 ICS 和订阅页 → 写状态
   model.py            # Contest 数据模型
+  settings.py         # 历史保留窗口及赛程时长上限
   ics.py              # 极简 RFC 5545 生成器（转义、75 字节折行、VALARM）
   template.html       # 订阅页模板
   sources/
@@ -76,7 +77,7 @@ data/state.json              # 源数据缓存 + 事件时间戳（自动生成�
 ```python
 SOURCE = "luogu"          # 唯一标识，参与 UID
 LABEL = "洛谷"             # 展示名
-def fetch() -> list[Contest]:  # 返回 model.Contest 列表
+def fetch(*, since=None) -> list[Contest]:  # 返回结束时间 >= since 的比赛
     ...
 ```
 
@@ -95,6 +96,6 @@ python3 scripts/build.py     # 仅用标准库，Python 3.9+
 
 - 时间统一以 UTC 写入 `DTSTART` / `DTEND`，客户端会按本地时区展示；描述里同时给出 UTC 和北京时间。
 - 事件内容没变化时沿用旧的 `DTSTAMP`，避免客户端把每次抓取都当成“比赛信息更新”。
-- 已经结束超过 6 小时的比赛会从订阅文件里移除（长赛程的 AHC 不会在开赛时突然消失）。
+- 已经结束超过 30 天的比赛会从订阅文件及源数据缓存里移除。首次更新即抓取近 30 天的历史比赛；历史比赛不附带过期 VALARM，避免导入时产生过期提醒。
 - 时长严格大于 12 小时的比赛整体跳过（既不进 `.ics`，也不计入订阅页的“近期比赛”统计）。
 - 文件按 RFC 5545 折行到 75 字节以内，中文不会被截断在字符中间。

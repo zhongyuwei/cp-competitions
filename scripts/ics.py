@@ -124,7 +124,8 @@ def build_calendar(
                 "TRANSP:TRANSPARENT",
             ]
         )
-        for ahead, template in reminders:
+        # 已结束比赛仅供回顾，补录历史事件时不携带过期提醒。
+        for ahead, template in (reminders if contest.end > generated_at else []):
             message = template.format(
                 name=contest.name,
                 label=contest.source_label,

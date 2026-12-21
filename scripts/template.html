@@ -170,7 +170,7 @@
     <h1>cp-competitions</h1>
     <p>AtCoder / Codeforces 近期比赛日历订阅 · 自动更新</p>
     <div class="stats">
-      共 <b>{{TOTAL}}</b> 场比赛（{{SUMMARY}}）· 最近一场 <b>{{FIRST_START}}</b>
+      共 <b>{{TOTAL}}</b> 场比赛（{{SUMMARY}}）· 下一场 <b>{{FIRST_START}}</b>
     </div>
   </header>
 
@@ -187,7 +187,7 @@
       <span class="chip">⏰ 15 分钟前</span>
     </div>
     <div class="note">
-      数据每天自动抓取一次；时长超过 12 小时的比赛不会写入日历。若你使用 Google 日历（订阅式日历只支持一个默认提醒），
+      数据每天自动抓取一次；保留过去 30 天内结束的比赛及未来比赛，时长超过 12 小时的比赛不会写入日历。若你使用 Google 日历（订阅式日历只支持一个默认提醒），
       可以改用单提醒变体：<code>cp-competitions-1d.ics</code> / <code>-3h.ics</code> / <code>-15m.ics</code>，
       分别订阅后在日历设置里把默认提醒设为对应时间。
     </div>
@@ -212,7 +212,7 @@
   </section>
 
   <section class="card">
-    <div class="label">近期比赛</div>
+    <div class="label">即将开始 / 正在进行的比赛</div>
     <table>
       <thead>
         <tr>
@@ -224,6 +224,23 @@
       </thead>
       <tbody>
 {{ROWS}}
+      </tbody>
+    </table>
+  </section>
+
+  <section class="card">
+    <div class="label">过去 30 天已结束的比赛（{{PAST_TOTAL}} 场）</div>
+    <table>
+      <thead>
+        <tr>
+          <th>来源</th>
+          <th>比赛</th>
+          <th>开始（北京时间）</th>
+          <th>时长</th>
+        </tr>
+      </thead>
+      <tbody>
+{{PAST_ROWS}}
       </tbody>
     </table>
   </section>
