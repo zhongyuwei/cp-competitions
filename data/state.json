@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generated_at": "2026-12-21T05:58:43+00:00",
+  "generated_at": "2026-12-22T05:51:11+00:00",
   "sources": {
     "atcoder": {
-      "fetched_at": "2026-12-21T05:58:44.204626+00:00",
+      "fetched_at": "2026-12-22T05:51:12.141507+00:00",
       "contests": [
         {
           "source": "atcoder",
@@ -125,20 +125,6 @@
           "start": "2026-11-22T12:00:00+00:00",
           "duration": 9000,
           "url": "https://atcoder.jp/contests/arc234",
-          "detail": "赛制：Algorithm",
-          "categories": [
-            "AtCoder",
-            "Algorithm"
-          ]
-        },
-        {
-          "source": "atcoder",
-          "source_label": "AtCoder",
-          "uid": "atcoder-abc485@cp-competitions",
-          "name": "AtCoder Beginner Contest 485",
-          "start": "2026-11-21T12:00:00+00:00",
-          "duration": 6000,
-          "url": "https://atcoder.jp/contests/abc485",
           "detail": "赛制：Algorithm",
           "categories": [
             "AtCoder",
@@ -274,7 +260,7 @@
       ]
     },
     "codeforces": {
-      "fetched_at": "2026-12-21T05:58:44.494297+00:00",
+      "fetched_at": "2026-12-22T05:51:12.543300+00:00",
       "contests": [
         {
           "source": "codeforces",
@@ -541,54 +527,11 @@
             "Codeforces",
             "Codeforces Round"
           ]
-        },
-        {
-          "source": "codeforces",
-          "source_label": "Codeforces",
-          "uid": "codeforces-2287@cp-competitions",
-          "name": "Codeforces Round 1136 (Div. 1)",
-          "start": "2026-11-21T14:35:00+00:00",
-          "duration": 7200,
-          "url": "https://codeforces.com/contest/2287",
-          "detail": "赛制：Codeforces Round",
-          "categories": [
-            "Codeforces",
-            "Codeforces Round"
-          ]
-        },
-        {
-          "source": "codeforces",
-          "source_label": "Codeforces",
-          "uid": "codeforces-2288@cp-competitions",
-          "name": "Codeforces Round 1136 (Div. 2)",
-          "start": "2026-11-21T14:35:00+00:00",
-          "duration": 7200,
-          "url": "https://codeforces.com/contest/2288",
-          "detail": "赛制：Codeforces Round",
-          "categories": [
-            "Codeforces",
-            "Codeforces Round"
-          ]
         }
       ]
     }
   },
   "stamps": {
-    "atcoder-abc485@cp-competitions": {
-      "signature": "2026-11-21T12:00:00+00:00|6000|AtCoder Beginner Contest 485|https://atcoder.jp/contests/abc485",
-      "stamp": "2026-12-21T05:58:43+00:00",
-      "has_alarms": false
-    },
-    "codeforces-2287@cp-competitions": {
-      "signature": "2026-11-21T14:35:00+00:00|7200|Codeforces Round 1136 (Div. 1)|https://codeforces.com/contest/2287",
-      "stamp": "2026-12-21T05:58:43+00:00",
-      "has_alarms": false
-    },
-    "codeforces-2288@cp-competitions": {
-      "signature": "2026-11-21T14:35:00+00:00|7200|Codeforces Round 1136 (Div. 2)|https://codeforces.com/contest/2288",
-      "stamp": "2026-12-21T05:58:43+00:00",
-      "has_alarms": false
-    },
     "codeforces-2289@cp-competitions": {
       "signature": "2026-11-22T09:05:00+00:00|7200|Codeforces Round 1137 (Div. 2)|https://codeforces.com/contest/2289",
       "stamp": "2026-12-21T05:58:43+00:00",
@@ -763,6 +706,21 @@
       "signature": "2027-02-28T04:00:00+00:00|21600|The 4th Masters Championship-qual-|https://atcoder.jp/contests/masters2027-qual",
       "stamp": "2026-12-14T06:02:47+00:00",
       "has_alarms": true
+    },
+    "atcoder-abc485@cp-competitions": {
+      "signature": "2026-11-21T12:00:00+00:00|6000|AtCoder Beginner Contest 485|https://atcoder.jp/contests/abc485",
+      "stamp": "2026-12-21T05:58:43+00:00",
+      "has_alarms": false
+    },
+    "codeforces-2287@cp-competitions": {
+      "signature": "2026-11-21T14:35:00+00:00|7200|Codeforces Round 1136 (Div. 1)|https://codeforces.com/contest/2287",
+      "stamp": "2026-12-21T05:58:43+00:00",
+      "has_alarms": false
+    },
+    "codeforces-2288@cp-competitions": {
+      "signature": "2026-11-21T14:35:00+00:00|7200|Codeforces Round 1136 (Div. 2)|https://codeforces.com/contest/2288",
+      "stamp": "2026-12-21T05:58:43+00:00",
+      "has_alarms": false
     },
     "codeforces-2298@cp-competitions": {
       "signature": "2026-12-22T14:35:00+00:00|8100|Codeforces Round 1142 (Div. 3)|https://codeforces.com/contest/2298",
