@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generated_at": "2026-12-22T05:51:11+00:00",
+  "generated_at": "2026-12-23T05:06:30+00:00",
   "sources": {
     "atcoder": {
-      "fetched_at": "2026-12-22T05:51:12.141507+00:00",
+      "fetched_at": "2026-12-23T05:06:32.754926+00:00",
       "contests": [
         {
           "source": "atcoder",
@@ -111,20 +111,6 @@
           "start": "2026-11-27T08:30:00+00:00",
           "duration": 10800,
           "url": "https://atcoder.jp/contests/ycpc2026",
-          "detail": "赛制：Algorithm",
-          "categories": [
-            "AtCoder",
-            "Algorithm"
-          ]
-        },
-        {
-          "source": "atcoder",
-          "source_label": "AtCoder",
-          "uid": "atcoder-arc234@cp-competitions",
-          "name": "AtCoder Regular Contest++ 234",
-          "start": "2026-11-22T12:00:00+00:00",
-          "duration": 9000,
-          "url": "https://atcoder.jp/contests/arc234",
           "detail": "赛制：Algorithm",
           "categories": [
             "AtCoder",
@@ -260,7 +246,7 @@
       ]
     },
     "codeforces": {
-      "fetched_at": "2026-12-22T05:51:12.543300+00:00",
+      "fetched_at": "2026-12-23T05:06:33.088399+00:00",
       "contests": [
         {
           "source": "codeforces",
@@ -513,35 +499,11 @@
             "Codeforces",
             "ICPC"
           ]
-        },
-        {
-          "source": "codeforces",
-          "source_label": "Codeforces",
-          "uid": "codeforces-2289@cp-competitions",
-          "name": "Codeforces Round 1137 (Div. 2)",
-          "start": "2026-11-22T09:05:00+00:00",
-          "duration": 7200,
-          "url": "https://codeforces.com/contest/2289",
-          "detail": "赛制：Codeforces Round",
-          "categories": [
-            "Codeforces",
-            "Codeforces Round"
-          ]
         }
       ]
     }
   },
   "stamps": {
-    "codeforces-2289@cp-competitions": {
-      "signature": "2026-11-22T09:05:00+00:00|7200|Codeforces Round 1137 (Div. 2)|https://codeforces.com/contest/2289",
-      "stamp": "2026-12-21T05:58:43+00:00",
-      "has_alarms": false
-    },
-    "atcoder-arc234@cp-competitions": {
-      "signature": "2026-11-22T12:00:00+00:00|9000|AtCoder Regular Contest++ 234|https://atcoder.jp/contests/arc234",
-      "stamp": "2026-12-21T05:58:43+00:00",
-      "has_alarms": false
-    },
     "atcoder-ycpc2026@cp-competitions": {
       "signature": "2026-11-27T08:30:00+00:00|10800|YCPC 2026|https://atcoder.jp/contests/ycpc2026",
       "stamp": "2026-12-21T05:58:43+00:00",
@@ -624,18 +586,18 @@
     },
     "codeforces-2302@cp-competitions": {
       "signature": "2026-12-22T14:35:00+00:00|10800|Codeforces Round 1142 (Div. 1)|https://codeforces.com/contest/2302",
-      "stamp": "2026-12-16T11:15:19+00:00",
-      "has_alarms": true
+      "stamp": "2026-12-23T05:06:30+00:00",
+      "has_alarms": false
     },
     "codeforces-2303@cp-competitions": {
       "signature": "2026-12-22T14:35:00+00:00|10800|Codeforces Round 1142 (Div. 2)|https://codeforces.com/contest/2303",
-      "stamp": "2026-12-16T11:15:19+00:00",
-      "has_alarms": true
+      "stamp": "2026-12-23T05:06:30+00:00",
+      "has_alarms": false
     },
     "codeforces-2304@cp-competitions": {
       "signature": "2026-12-22T14:35:00+00:00|10800|Codeforces Round 1142 (Div. 3)|https://codeforces.com/contest/2304",
-      "stamp": "2026-12-16T11:15:19+00:00",
-      "has_alarms": true
+      "stamp": "2026-12-23T05:06:30+00:00",
+      "has_alarms": false
     },
     "codeforces-2305@cp-competitions": {
       "signature": "2026-12-24T14:35:00+00:00|9000|Codeforces Round 1143 (Div. 3)|https://codeforces.com/contest/2305",
@@ -706,6 +668,16 @@
       "signature": "2027-02-28T04:00:00+00:00|21600|The 4th Masters Championship-qual-|https://atcoder.jp/contests/masters2027-qual",
       "stamp": "2026-12-14T06:02:47+00:00",
       "has_alarms": true
+    },
+    "codeforces-2289@cp-competitions": {
+      "signature": "2026-11-22T09:05:00+00:00|7200|Codeforces Round 1137 (Div. 2)|https://codeforces.com/contest/2289",
+      "stamp": "2026-12-21T05:58:43+00:00",
+      "has_alarms": false
+    },
+    "atcoder-arc234@cp-competitions": {
+      "signature": "2026-11-22T12:00:00+00:00|9000|AtCoder Regular Contest++ 234|https://atcoder.jp/contests/arc234",
+      "stamp": "2026-12-21T05:58:43+00:00",
+      "has_alarms": false
     },
     "atcoder-abc485@cp-competitions": {
       "signature": "2026-11-21T12:00:00+00:00|6000|AtCoder Beginner Contest 485|https://atcoder.jp/contests/abc485",
