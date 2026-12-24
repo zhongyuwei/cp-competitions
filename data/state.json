@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generated_at": "2026-12-23T05:06:30+00:00",
+  "generated_at": "2026-12-24T05:13:43+00:00",
   "sources": {
     "atcoder": {
-      "fetched_at": "2026-12-23T05:06:32.754926+00:00",
+      "fetched_at": "2026-12-24T05:13:44.303032+00:00",
       "contests": [
         {
           "source": "atcoder",
@@ -204,6 +204,20 @@
         {
           "source": "atcoder",
           "source_label": "AtCoder",
+          "uid": "atcoder-aalc002@cp-competitions",
+          "name": "AAL Contest 002: Interactive 24",
+          "start": "2027-01-11T04:00:00+00:00",
+          "duration": 21600,
+          "url": "https://atcoder.jp/contests/aalc002",
+          "detail": "赛制：Algorithm",
+          "categories": [
+            "AtCoder",
+            "Algorithm"
+          ]
+        },
+        {
+          "source": "atcoder",
+          "source_label": "AtCoder",
           "uid": "atcoder-agc082@cp-competitions",
           "name": "AtCoder Grand Contest 082",
           "start": "2027-01-17T12:00:00+00:00",
@@ -246,7 +260,7 @@
       ]
     },
     "codeforces": {
-      "fetched_at": "2026-12-23T05:06:33.088399+00:00",
+      "fetched_at": "2026-12-24T05:13:44.618594+00:00",
       "contests": [
         {
           "source": "codeforces",
@@ -652,6 +666,11 @@
     "atcoder-arc235@cp-competitions": {
       "signature": "2027-01-10T12:00:00+00:00|7200|ALGO ARTIS Programming Contest 2027 January（AtCoder Regular Contest-- 235）|https://atcoder.jp/contests/arc235",
       "stamp": "2026-12-11T14:00:07+00:00",
+      "has_alarms": true
+    },
+    "atcoder-aalc002@cp-competitions": {
+      "signature": "2027-01-11T04:00:00+00:00|21600|AAL Contest 002: Interactive 24|https://atcoder.jp/contests/aalc002",
+      "stamp": "2026-12-24T05:13:43+00:00",
       "has_alarms": true
     },
     "atcoder-agc082@cp-competitions": {

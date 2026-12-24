@@ -568,6 +568,29 @@ X-WR-ALARMUID:atcoder-arc235@cp-competitions-PT3H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:atcoder-aalc002@cp-competitions
+DTSTAMP:20261224T051343Z
+DTSTART:20270111T040000Z
+DTEND:20270111T100000Z
+SUMMARY:[AtCoder] AAL Contest 002: Interactive 24
+DESCRIPTION:AAL Contest 002: Interactive 24\n\n开始：2027-01-11 04:00 UT
+ C（北京时间 2027-01-11 12:00）\n时长：6 小时\n链接：https://
+ atcoder.jp/contests/aalc002\n\n赛制：Algorithm\n\n由 cp-competitions 
+ 自动生成
+URL:https://atcoder.jp/contests/aalc002
+LOCATION:Online
+CATEGORIES:AtCoder,Algorithm
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 小时后开赛：AAL Contest 002: Interactive 24（AtCoder
+ ）
+TRIGGER:-PT3H
+X-WR-ALARMUID:atcoder-aalc002@cp-competitions-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:atcoder-agc082@cp-competitions
 DTSTAMP:20261113T053152Z
 DTSTART:20270117T120000Z
