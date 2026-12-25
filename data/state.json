@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generated_at": "2026-12-24T05:13:43+00:00",
+  "generated_at": "2026-12-25T04:57:41+00:00",
   "sources": {
     "atcoder": {
-      "fetched_at": "2026-12-24T05:13:44.303032+00:00",
+      "fetched_at": "2026-12-25T04:57:42.048034+00:00",
       "contests": [
         {
           "source": "atcoder",
@@ -260,7 +260,7 @@
       ]
     },
     "codeforces": {
-      "fetched_at": "2026-12-24T05:13:44.618594+00:00",
+      "fetched_at": "2026-12-25T04:57:42.421011+00:00",
       "contests": [
         {
           "source": "codeforces",
@@ -323,7 +323,7 @@
           "source_label": "Codeforces",
           "uid": "codeforces-2305@cp-competitions",
           "name": "Codeforces Round 1143 (Div. 3)",
-          "start": "2026-12-24T14:35:00+00:00",
+          "start": "2026-12-24T14:45:00+00:00",
           "duration": 9000,
           "url": "https://codeforces.com/contest/2305",
           "detail": "赛制：ICPC",
@@ -614,9 +614,9 @@
       "has_alarms": false
     },
     "codeforces-2305@cp-competitions": {
-      "signature": "2026-12-24T14:35:00+00:00|9000|Codeforces Round 1143 (Div. 3)|https://codeforces.com/contest/2305",
-      "stamp": "2026-12-16T11:15:19+00:00",
-      "has_alarms": true
+      "signature": "2026-12-24T14:45:00+00:00|9000|Codeforces Round 1143 (Div. 3)|https://codeforces.com/contest/2305",
+      "stamp": "2026-12-25T04:57:41+00:00",
+      "has_alarms": false
     },
     "atcoder-ahc076@cp-competitions": {
       "signature": "2026-12-26T06:00:00+00:00|14400|AtCoder Heuristic Contest 076|https://atcoder.jp/contests/ahc076",

@@ -319,12 +319,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:codeforces-2305@cp-competitions
-DTSTAMP:20261216T111519Z
-DTSTART:20261224T143500Z
-DTEND:20261224T170500Z
+DTSTAMP:20261225T045741Z
+DTSTART:20261224T144500Z
+DTEND:20261224T171500Z
 SUMMARY:[Codeforces] Codeforces Round 1143 (Div. 3)
-DESCRIPTION:Codeforces Round 1143 (Div. 3)\n\n开始：2026-12-24 14:35 UTC
- （北京时间 2026-12-24 22:35）\n时长：2 小时 30 分\n链接：ht
+DESCRIPTION:Codeforces Round 1143 (Div. 3)\n\n开始：2026-12-24 14:45 UTC
+ （北京时间 2026-12-24 22:45）\n时长：2 小时 30 分\n链接：ht
  tps://codeforces.com/contest/2305\n\n赛制：ICPC\n\n由 cp-competitions 
  自动生成
 URL:https://codeforces.com/contest/2305
@@ -332,13 +332,6 @@ LOCATION:Online
 CATEGORIES:Codeforces,ICPC
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:明天有比赛：Codeforces Round 1143 (Div. 3)（Codeforces
- ）
-TRIGGER:-P1D
-X-WR-ALARMUID:codeforces-2305@cp-competitions-P1D
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:atcoder-ahc076@cp-competitions
